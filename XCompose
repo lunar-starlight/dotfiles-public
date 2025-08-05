@@ -1,0 +1,3456 @@
+<Multi_key> <1> <slash> <2> : "½"   onehalf # VULGAR FRACTION ONE HALF
+<Multi_key> <1> <slash> <3> : "⅓"   U2153 # VULGAR FRACTION ONE THIRD
+<Multi_key> <1> <slash> <4> : "¼"   onequarter # VULGAR FRACTION ONE QUARTER
+<Multi_key> <1> <slash> <5> : "⅕"   U2155 # VULGAR FRACTION ONE FIFTH
+<Multi_key> <1> <slash> <6> : "⅙"   U2159 # VULGAR FRACTION ONE SIXTH
+<Multi_key> <1> <slash> <8> : "⅛"   U215B # VULGAR FRACTION ONE EIGHTH
+<Multi_key> <2> <slash> <3> : "⅔"   U2154 # VULGAR FRACTION TWO THIRDS
+<Multi_key> <2> <slash> <5> : "⅖"   U2156 # VULGAR FRACTION TWO FIFTHS
+<Multi_key> <3> <slash> <4> : "¾"   threequarters # VULGAR FRACTION THREE QUARTERS
+<Multi_key> <3> <slash> <5> : "⅗"   U2157 # VULGAR FRACTION THREE FIFTHS
+<Multi_key> <3> <slash> <8> : "⅜"   U215C # VULGAR FRACTION THREE EIGHTHS
+<Multi_key> <4> <slash> <5> : "⅘"   U2158 # VULGAR FRACTION FOUR FIFTHS
+<Multi_key> <5> <slash> <6> : "⅚"   U215A # VULGAR FRACTION FIVE SIXTHS
+<Multi_key> <5> <slash> <8> : "⅝"   U215D # VULGAR FRACTION FIVE EIGHTHS
+<Multi_key> <7> <slash> <8> : "⅞"   U215E # VULGAR FRACTION SEVEN EIGHTHS
+<Multi_key> <A> <n> <d> : "⋀"  # latex \bigwedge
+<Multi_key> <C> <a> <p> : "⋂"  # latex \bigcap
+<Multi_key> <C> <u> <p> : "⋃"  # latex \bigcup
+<Multi_key> <F> <r> <a> <A> : "𝕬"
+<Multi_key> <F> <r> <a> <B> : "𝕭"
+<Multi_key> <F> <r> <a> <C> : "𝕮"
+<Multi_key> <F> <r> <a> <D> : "𝕯"
+<Multi_key> <F> <r> <a> <E> : "𝕰"
+<Multi_key> <F> <r> <a> <F> : "𝕱"
+<Multi_key> <F> <r> <a> <G> : "𝕲"
+<Multi_key> <F> <r> <a> <H> : "𝕳"
+<Multi_key> <F> <r> <a> <I> : "𝕵"
+<Multi_key> <F> <r> <a> <J> : "𝕴"
+<Multi_key> <F> <r> <a> <K> : "𝕶"
+<Multi_key> <F> <r> <a> <L> : "𝕷"
+<Multi_key> <F> <r> <a> <M> : "𝕸"
+<Multi_key> <F> <r> <a> <N> : "𝕹"
+<Multi_key> <F> <r> <a> <O> : "𝕺"
+<Multi_key> <F> <r> <a> <P> : "𝕻"
+<Multi_key> <F> <r> <a> <Q> : "𝕼"
+<Multi_key> <F> <r> <a> <R> : "𝕽"
+<Multi_key> <F> <r> <a> <S> : "𝕾"
+<Multi_key> <F> <r> <a> <T> : "𝕿"
+<Multi_key> <F> <r> <a> <U> : "𝖀"
+<Multi_key> <F> <r> <a> <V> : "𝖁"
+<Multi_key> <F> <r> <a> <W> : "𝖂"
+<Multi_key> <F> <r> <a> <X> : "𝖃"
+<Multi_key> <F> <r> <a> <Y> : "𝖄"
+<Multi_key> <F> <r> <a> <Z> : "𝖅"
+<Multi_key> <F> <r> <a> <a> : "𝖆"
+<Multi_key> <F> <r> <a> <b> : "𝖇"
+<Multi_key> <F> <r> <a> <c> : "𝖈"
+<Multi_key> <F> <r> <a> <d> : "𝖉"
+<Multi_key> <F> <r> <a> <e> : "𝖊"
+<Multi_key> <F> <r> <a> <f> : "𝖋"
+<Multi_key> <F> <r> <a> <g> : "𝖌"
+<Multi_key> <F> <r> <a> <h> : "𝖍"
+<Multi_key> <F> <r> <a> <i> : "𝖎"
+<Multi_key> <F> <r> <a> <j> : "𝖏"
+<Multi_key> <F> <r> <a> <k> : "𝖐"
+<Multi_key> <F> <r> <a> <l> : "𝖑"
+<Multi_key> <F> <r> <a> <m> : "𝖒"
+<Multi_key> <F> <r> <a> <n> : "𝖓"
+<Multi_key> <F> <r> <a> <o> : "𝖔"
+<Multi_key> <F> <r> <a> <p> : "𝖕"
+<Multi_key> <F> <r> <a> <q> : "𝖖"
+<Multi_key> <F> <r> <a> <r> : "𝖗"
+<Multi_key> <F> <r> <a> <s> : "𝖘"
+<Multi_key> <F> <r> <a> <t> : "𝖙"
+<Multi_key> <F> <r> <a> <u> : "𝖚"
+<Multi_key> <F> <r> <a> <v> : "𝖛"
+<Multi_key> <F> <r> <a> <w> : "𝖜"
+<Multi_key> <F> <r> <a> <x> : "𝖝"
+<Multi_key> <F> <r> <a> <y> : "𝖞"
+<Multi_key> <F> <r> <a> <z> : "𝖟"
+<Multi_key> <G> <Q> <O> : "Ο"    U039F    # GREEK CAPITAL LETTER OMICRON
+<Multi_key> <G> <Q> <P> : "Ψ"    U03A8    # GREEK CAPITAL LETTER PSI
+<Multi_key> <G> <Q> <S> : "Σ"    U03C2    # GREEK CAPITAL LETTER SIGMA
+<Multi_key> <G> <Q> <T> : "Θ"    U0398    # GREEK CAPITAL LETTER THETA
+<Multi_key> <G> <Q> <X> : "Ξ"    U039E    # GREEK CAPITAL LETTER XI
+<Multi_key> <G> <R> <A> : "Α"    U0391    # GREEK CAPITAL LETTER ALPHA
+<Multi_key> <G> <R> <B> : "Β"    U0392    # GREEK CAPITAL LETTER BETA
+<Multi_key> <G> <R> <D> : "Δ"    U0394    # GREEK CAPITAL LETTER DELTA
+<Multi_key> <G> <R> <E> : "Ε"    U0395    # GREEK CAPITAL LETTER EPSILON
+<Multi_key> <G> <R> <F> : "Φ"    U03A6    # GREEK CAPITAL LETTER PHI
+<Multi_key> <G> <R> <G> : "Γ"    U0393    # GREEK CAPITAL LETTER GAMMA
+<Multi_key> <G> <R> <H> : "Η"    U0397    # GREEK CAPITAL LETTER ETA
+<Multi_key> <G> <R> <I> : "Ι"    U0399    # GREEK CAPITAL LETTER IOTA
+<Multi_key> <G> <R> <K> : "Κ"    U039A    # GREEK CAPITAL LETTER KAPPA
+<Multi_key> <G> <R> <L> : "Λ"    U039B    # GREEK CAPITAL LETTER LAMDA
+<Multi_key> <G> <R> <M> : "Μ"    U039C    # GREEK CAPITAL LETTER MU
+<Multi_key> <G> <R> <N> : "Ν"    U039D    # GREEK CAPITAL LETTER NU
+<Multi_key> <G> <R> <O> : "Ω"    U03A9    # GREEK CAPITAL LETTER OMEGA
+<Multi_key> <G> <R> <P> : "Π"    U03A0    # GREEK CAPITAL LETTER PI
+<Multi_key> <G> <R> <R> : "Ρ"    U03A1    # GREEK CAPITAL LETTER RHO
+<Multi_key> <G> <R> <S> : "Σ"    U03A3    # GREEK CAPITAL LETTER SIGMA
+<Multi_key> <G> <R> <T> : "Τ"    U03A4    # GREEK CAPITAL LETTER TAU
+<Multi_key> <G> <R> <U> : "Υ"    U03A5    # GREEK CAPITAL LETTER UPSILON
+<Multi_key> <G> <R> <X> : "Χ"    U03A7    # GREEK CAPITAL LETTER CHI
+<Multi_key> <G> <R> <Z> : "Ζ"    U0396    # GREEK CAPITAL LETTER ZETA
+<Multi_key> <L> <D> <O> <T> <S> : "⋯"  # latex \cdots
+<Multi_key> <O> <asterisk> : "⊛"  # latex \circledast
+<Multi_key> <O> <plus> : "⨁"  # latex \bigoplus
+<Multi_key> <O> <x> : "⨂"  # latex \bigotimes
+<Multi_key> <U> <p> <l> <u> <s> : "⨄"  # latex \Uplus
+<Multi_key> <V> <C> : "Č"
+<Multi_key> <V> <S> : "Š"
+<Multi_key> <V> <Z> : "Ž"
+<Multi_key> <V> <e> <e> : "⋁"  # latex \bigvee
+<Multi_key> <W> <e> <d> <g> <e> : "⋀"  # latex \bigwedge
+<Multi_key> <X> <X> : "⋅"  # latex \cdot
+<Multi_key> <a> <n> <a> <r> <c> <h> <y> : "Ⓐ"
+<Multi_key> <a> <n> <d> : "∧"  # latex \wedge
+<Multi_key> <a> <p> <p> <r> <o> <x> : "≈"  # latex \approx
+<Multi_key> <apostrophe> <c> : "ć"
+<Multi_key> <asciicircum> <0> : "⁰"
+<Multi_key> <asciicircum> <1> : "¹"
+<Multi_key> <asciicircum> <2> : "²"
+<Multi_key> <asciicircum> <3> : "³"
+<Multi_key> <asciicircum> <4> : "⁴"
+<Multi_key> <asciicircum> <5> : "⁵"
+<Multi_key> <asciicircum> <6> : "⁶"
+<Multi_key> <asciicircum> <7> : "⁷"
+<Multi_key> <asciicircum> <8> : "⁸"
+<Multi_key> <asciicircum> <9> : "⁹"
+<Multi_key> <asciicircum> <A> : "ₐ"
+<Multi_key> <asciicircum> <E> : "ₑ"
+<Multi_key> <asciicircum> <H> : "ₕ"
+<Multi_key> <asciicircum> <I> : "ᵢ"
+<Multi_key> <asciicircum> <J> : "ⱼ"
+<Multi_key> <asciicircum> <K> : "ₖ"
+<Multi_key> <asciicircum> <L> : "ₗ"
+<Multi_key> <asciicircum> <M> : "ₘ"
+<Multi_key> <asciicircum> <N> : "ₙ"
+<Multi_key> <asciicircum> <O> : "ₒ"
+<Multi_key> <asciicircum> <P> : "ₚ"
+<Multi_key> <asciicircum> <R> : "ᵣ"
+<Multi_key> <asciicircum> <S> : "ₛ"
+<Multi_key> <asciicircum> <T> : "ₜ"
+<Multi_key> <asciicircum> <U> : "ᵤ"
+<Multi_key> <asciicircum> <V> : "ᵥ"
+<Multi_key> <asciicircum> <X> : "ₓ"
+<Multi_key> <asciicircum> <a> : "ᵃ"
+<Multi_key> <asciicircum> <ampersand> : "₇"
+<Multi_key> <asciicircum> <asciicircum> : "₆"
+<Multi_key> <asciicircum> <asterisk> : "₈"
+<Multi_key> <asciicircum> <at> : "₂"
+<Multi_key> <asciicircum> <b> : "ᵇ"
+<Multi_key> <asciicircum> <bracketleft> : "₉"
+<Multi_key> <asciicircum> <bracketright> : "₀"
+<Multi_key> <asciicircum> <c> : "ᶜ"
+<Multi_key> <asciicircum> <d> : "ᵈ"
+<Multi_key> <asciicircum> <dollar> : "₄"
+<Multi_key> <asciicircum> <e> : "ᵉ"
+<Multi_key> <asciicircum> <exclam> : "₁"
+<Multi_key> <asciicircum> <f> : "ᶠ"
+<Multi_key> <asciicircum> <g> : "ᵍ"
+<Multi_key> <asciicircum> <h> : "ʰ"
+<Multi_key> <asciicircum> <i> : "ⁱ"
+<Multi_key> <asciicircum> <j> : "ʲ"
+<Multi_key> <asciicircum> <k> : "ᵏ"
+<Multi_key> <asciicircum> <l> : "ˡ"
+<Multi_key> <asciicircum> <m> : "ᵐ"
+<Multi_key> <asciicircum> <n> : "ⁿ"
+<Multi_key> <asciicircum> <numbersign> : "₃"
+<Multi_key> <asciicircum> <o> : "ᵒ"
+<Multi_key> <asciicircum> <p> : "ᵖ"
+<Multi_key> <asciicircum> <parenleft> : "⁽"
+<Multi_key> <asciicircum> <parenright> : "⁾"
+<Multi_key> <asciicircum> <percent> : "₅"
+<Multi_key> <asciicircum> <q> : "𐞥"
+<Multi_key> <asciicircum> <r> : "ʳ"
+<Multi_key> <asciicircum> <s> : "ˢ"
+<Multi_key> <asciicircum> <t> : "ᵗ"
+<Multi_key> <asciicircum> <u> : "ᵘ"
+<Multi_key> <asciicircum> <underscore> <M> : "₋"
+<Multi_key> <asciicircum> <underscore> <P> : "₊"
+<Multi_key> <asciicircum> <underscore> <m> : "⁻"
+<Multi_key> <asciicircum> <underscore> <p> : "⁺"
+<Multi_key> <asciicircum> <v> : "ᵛ"
+<Multi_key> <asciicircum> <w> : "ʷ"
+<Multi_key> <asciicircum> <x> : "ˣ"
+<Multi_key> <asciicircum> <y> : "ʸ"
+<Multi_key> <asciicircum> <z> : "ᶻ"
+<Multi_key> <b> <A> : "𝔸"  # latex \bA
+<Multi_key> <b> <B> : "𝔹"  # latex \bB
+<Multi_key> <b> <C> : "ℂ"  # latex \bC
+<Multi_key> <b> <D> : "𝔻"  # latex \bD
+<Multi_key> <b> <E> : "𝔼"  # latex \bE
+<Multi_key> <b> <F> : "𝔽"  # latex \bF
+<Multi_key> <b> <G> : "𝔽"  # latex \bF
+<Multi_key> <b> <H> : "ℍ"  # latex \bH
+<Multi_key> <b> <I> : "𝕀"  # latex \bI
+<Multi_key> <b> <J> : "𝕁"  # latex \bJ
+<Multi_key> <b> <K> : "𝕂"  # latex \bK 0x1d54
+<Multi_key> <b> <L> : "𝕃"  # latex \bL
+<Multi_key> <b> <M> : "𝕄"  # latex \bM
+<Multi_key> <b> <N> : "ℕ"  # latex \bN
+<Multi_key> <b> <O> : "𝕆"  # latex \bO
+<Multi_key> <b> <P> : "ℙ"  # latex \bP
+<Multi_key> <b> <Q> : "ℚ"  # latex \bQ
+<Multi_key> <b> <R> : "ℝ"  # latex \bR
+<Multi_key> <b> <S> : "𝕊"  # latex \bS
+<Multi_key> <b> <T> : "𝕋"  # latex \bT
+<Multi_key> <b> <U> : "𝕌"  # latex \bU
+<Multi_key> <b> <V> : "𝕍"  # latex \bV
+<Multi_key> <b> <W> : "𝕎"  # latex \bW
+<Multi_key> <b> <X> : "𝕏"  # latex \bX
+<Multi_key> <b> <Y> : "𝕐"  # latex \bY
+<Multi_key> <b> <Z> : "ℤ"  # latex \bZ
+<Multi_key> <b> <o> <t> : "⊥"  # latex \bot
+<Multi_key> <b> <o> <x> : "□"  # latex ?
+<Multi_key> <b> <u> <l> <l> <e> <t> : "•"  # latex \bullet
+<Multi_key> <backslash> : "⧵"  # latex \setminus
+<Multi_key> <bar> <bar> : "‖"  # latex \|
+<Multi_key> <bracketleft> : "⟦"  # latex \llbracket
+<Multi_key> <bracketright> : "⟧"  # latex \rrbracket
+<Multi_key> <c> <a> <l> <0> : "𝟎"
+<Multi_key> <c> <a> <l> <1> : "𝟏"
+<Multi_key> <c> <a> <l> <2> : "𝟐"
+<Multi_key> <c> <a> <l> <3> : "𝟑"
+<Multi_key> <c> <a> <l> <4> : "𝟒"
+<Multi_key> <c> <a> <l> <5> : "𝟓"
+<Multi_key> <c> <a> <l> <6> : "𝟔"
+<Multi_key> <c> <a> <l> <7> : "𝟕"
+<Multi_key> <c> <a> <l> <8> : "𝟖"
+<Multi_key> <c> <a> <l> <9> : "𝟗"
+<Multi_key> <c> <a> <l> <A> : "𝒜"
+<Multi_key> <c> <a> <l> <B> : "ℬ"
+<Multi_key> <c> <a> <l> <C> : "𝒞"
+<Multi_key> <c> <a> <l> <D> : "𝒟"
+<Multi_key> <c> <a> <l> <E> : "ℰ"
+<Multi_key> <c> <a> <l> <F> : "ℱ"
+<Multi_key> <c> <a> <l> <G> : "𝒢"
+<Multi_key> <c> <a> <l> <H> : "ℋ"
+<Multi_key> <c> <a> <l> <I> : "ℐ"
+<Multi_key> <c> <a> <l> <J> : "𝒥"
+<Multi_key> <c> <a> <l> <K> : "𝒦"
+<Multi_key> <c> <a> <l> <L> : "ℒ"
+<Multi_key> <c> <a> <l> <M> : "ℳ"
+<Multi_key> <c> <a> <l> <N> : "𝒩"
+<Multi_key> <c> <a> <l> <O> : "𝒪"
+<Multi_key> <c> <a> <l> <P> : "𝒫"
+<Multi_key> <c> <a> <l> <Q> : "𝒬"
+<Multi_key> <c> <a> <l> <R> : "ℛ"
+<Multi_key> <c> <a> <l> <S> : "𝒮"
+<Multi_key> <c> <a> <l> <T> : "𝒯"
+<Multi_key> <c> <a> <l> <U> : "𝒰"
+<Multi_key> <c> <a> <l> <V> : "𝒱"
+<Multi_key> <c> <a> <l> <W> : "𝒲"
+<Multi_key> <c> <a> <l> <X> : "𝒳"
+<Multi_key> <c> <a> <l> <Y> : "𝒴"
+<Multi_key> <c> <a> <l> <Z> : "𝒵"
+<Multi_key> <c> <a> <p> : "∩"  # latex \cap
+<Multi_key> <c> <d> <o> <t> : "⋅"  # latex \cdot
+<Multi_key> <c> <h> <e> <c> <k> : "✓"
+<Multi_key> <c> <i> <r> <c> : "∘"  # latex \circ
+<Multi_key> <c> <o> <n> <g> : "≅"  # latex \cong
+<Multi_key> <c> <r> <o> <s> <s> : "✗"
+<Multi_key> <c> <u> <p> : "∪"  # latex \cup
+<Multi_key> <colon> <colon> : "∷"  # latex ?
+<Multi_key> <colon> <equal> : "≔"  # latex \coloneq
+<Multi_key> <colon> <space> : "﹕ "  # latex \?
+<Multi_key> <comma> : "⹁"  # latex ?
+<Multi_key> <d> <e> <g> : "°"
+<Multi_key> <d> <o> <w> <n> : "↓"  # latex \downarrow
+<Multi_key> <e> <m> <p> <t> <y> : "∅"  # latex \empty
+<Multi_key> <e> <n> <t> <a> <i> <l> <s> : "⊨"  # latex \vDash
+<Multi_key> <e> <q> <m> <a> <y> <b> <e> : "≟"  # latex \?
+<Multi_key> <e> <q> <u> <i> <v> : "≡"  # latex \equiv
+<Multi_key> <e> <x> <i> <s> <t> <s> : "∃"  # latex \exists
+<Multi_key> <equal> <colon> : "≕"  # latex \coloneq
+<Multi_key> <f> <l> <a> <t> : "♭"  # latex ?
+<Multi_key> <f> <o> <r> <a> <l> <l> : "∀"  # latex \forall
+<Multi_key> <f> <o> <r> <c> <e> <s> : "⊩"  # latex \Vdash
+<Multi_key> <f> <r> <a> <A> : "𝔄"
+<Multi_key> <f> <r> <a> <B> : "𝔅"
+<Multi_key> <f> <r> <a> <C> : "ℭ"
+<Multi_key> <f> <r> <a> <D> : "𝔇"
+<Multi_key> <f> <r> <a> <E> : "𝔈"
+<Multi_key> <f> <r> <a> <F> : "𝔉"
+<Multi_key> <f> <r> <a> <G> : "𝔊"
+<Multi_key> <f> <r> <a> <H> : "ℌ"
+<Multi_key> <f> <r> <a> <I> : "𝔍"
+<Multi_key> <f> <r> <a> <J> : "ℑ"
+<Multi_key> <f> <r> <a> <K> : "𝔎"
+<Multi_key> <f> <r> <a> <L> : "𝔏"
+<Multi_key> <f> <r> <a> <M> : "𝔐"
+<Multi_key> <f> <r> <a> <N> : "𝔑"
+<Multi_key> <f> <r> <a> <O> : "𝔒"
+<Multi_key> <f> <r> <a> <P> : "𝔓"
+<Multi_key> <f> <r> <a> <Q> : "𝔔"
+<Multi_key> <f> <r> <a> <R> : "ℜ"
+<Multi_key> <f> <r> <a> <S> : "𝔖"
+<Multi_key> <f> <r> <a> <T> : "𝔗"
+<Multi_key> <f> <r> <a> <U> : "𝔘"
+<Multi_key> <f> <r> <a> <V> : "𝔙"
+<Multi_key> <f> <r> <a> <W> : "𝔚"
+<Multi_key> <f> <r> <a> <X> : "𝔛"
+<Multi_key> <f> <r> <a> <Y> : "𝔜"
+<Multi_key> <f> <r> <a> <Z> : "ℨ"
+<Multi_key> <f> <r> <a> <a> : "𝔞"
+<Multi_key> <f> <r> <a> <b> : "𝔟"
+<Multi_key> <f> <r> <a> <c> : "𝔠"
+<Multi_key> <f> <r> <a> <d> : "𝔡"
+<Multi_key> <f> <r> <a> <e> : "𝔢"
+<Multi_key> <f> <r> <a> <f> : "𝔣"
+<Multi_key> <f> <r> <a> <g> : "𝔤"
+<Multi_key> <f> <r> <a> <h> : "𝔥"
+<Multi_key> <f> <r> <a> <i> : "𝔦"
+<Multi_key> <f> <r> <a> <j> : "𝔧"
+<Multi_key> <f> <r> <a> <k> : "𝔨"
+<Multi_key> <f> <r> <a> <l> : "𝔩"
+<Multi_key> <f> <r> <a> <m> : "𝔪"
+<Multi_key> <f> <r> <a> <n> : "𝔫"
+<Multi_key> <f> <r> <a> <o> : "𝔬"
+<Multi_key> <f> <r> <a> <p> : "𝔭"
+<Multi_key> <f> <r> <a> <q> : "𝔮"
+<Multi_key> <f> <r> <a> <r> : "𝔯"
+<Multi_key> <f> <r> <a> <s> : "𝔰"
+<Multi_key> <f> <r> <a> <t> : "𝔱"
+<Multi_key> <f> <r> <a> <u> : "𝔲"
+<Multi_key> <f> <r> <a> <v> : "𝔳"
+<Multi_key> <f> <r> <a> <w> : "𝔴"
+<Multi_key> <f> <r> <a> <x> : "𝔵"
+<Multi_key> <f> <r> <a> <y> : "𝔶"
+<Multi_key> <f> <r> <a> <z> : "𝔷"
+<Multi_key> <f> <r> <o> <m> : "←"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <0> : "←0"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <1> : "←1"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <2> : "←2"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <3> : "←3"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <4> : "←4"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <5> : "←5"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <6> : "←6"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <7> : "←7"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <8> : "←8"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <9> : "←9"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <A> : "←A"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <B> : "←B"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <C> : "←C"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <D> : "←D"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <E> : "←E"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <F> : "←F"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <G> : "←G"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <H> : "←H"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <I> : "←I"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <J> : "←J"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <K> : "←K"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <L> : "←L"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <M> : "←M"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <N> : "←N"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <O> : "←O"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <P> : "←P"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <Q> : "←Q"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <R> : "←R"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <S> : "←S"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <T> : "←T"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <U> : "←U"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <V> : "←V"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <W> : "←W"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <X> : "←X"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <Y> : "←Y"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <Z> : "←Z"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <a> : "←a"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <b> : "←b"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <backslash> : "←\"#"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <c> : "←c"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <d> : "←d"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <e> : "←e"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <f> : "←f"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <g> : "←g"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <h> : "←h"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <i> : "←i"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <j> : "←j"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <k> : "←k"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <l> : "←l"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <m> : "←m"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <n> : "←n"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <o> : "←o"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <p> : "←p"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <q> : "←q"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <r> : "←r"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <s> : "←s"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <slash> : "←/"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <space> : "← "  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> : "←t"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <0> : "←t0"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <1> : "←t1"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <2> : "←t2"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <3> : "←t3"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <4> : "←t4"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <5> : "←t5"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <6> : "←t6"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <7> : "←t7"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <8> : "←t8"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <9> : "←t9"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <A> : "←tA"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <B> : "←tB"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <C> : "←tC"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <D> : "←tD"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <E> : "←tE"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <F> : "←tF"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <G> : "←tG"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <H> : "←tH"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <I> : "←tI"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <J> : "←tJ"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <K> : "←tK"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <L> : "←tL"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <M> : "←tM"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <N> : "←tN"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <O> : "←tO"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <P> : "←tP"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <Q> : "←tQ"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <R> : "←tR"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <S> : "←tS"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <T> : "←tT"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <U> : "←tU"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <V> : "←tV"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <W> : "←tW"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <X> : "←tX"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <Y> : "←tY"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <Z> : "←tZ"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <a> : "←ta"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <b> : "←tb"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <backslash> : "←t\"#"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <c> : "←tc"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <d> : "←td"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <e> : "←te"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <f> : "←tf"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <g> : "←tg"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <h> : "←th"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <i> : "←ti"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <j> : "←tj"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <k> : "←tk"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <l> : "←tl"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <m> : "←tm"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <n> : "←tn"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <o> : "⇄"  # latex \leadsto
+<Multi_key> <f> <r> <o> <m> <t> <p> : "←tp"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <q> : "←tq"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <r> : "←tr"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <s> : "←ts"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <slash> : "←t/"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <space> : "←t "  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <t> : "←tt"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <u> : "←tu"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <underscore> : "←t_"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <v> : "←tv"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <w> : "←tw"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <x> : "←tx"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <y> : "←ty"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <t> <z> : "←tz"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <u> : "←u"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <underscore> : "←_"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <v> : "←v"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <w> : "←w"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <x> : "←x"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <y> : "←y"  # latex \gets
+<Multi_key> <f> <r> <o> <m> <z> : "←z"  # latex \gets
+<Multi_key> <g> <e> <q> : "≥"  # latex \ge
+<Multi_key> <g> <q> <o> : "ο"    U03BF    # GREEK SMALL LETTER OMICRON
+<Multi_key> <g> <q> <p> : "ψ"    U03C8    # GREEK SMALL LETTER PSI
+<Multi_key> <g> <q> <s> : "ς"    U03C2    # GREEK SMALL LETTER FINAL SIGMA
+<Multi_key> <g> <q> <t> : "θ"    U03B8    # GREEK SMALL LETTER THETA
+<Multi_key> <g> <q> <x> : "ξ"    U03BE    # GREEK SMALL LETTER XI
+<Multi_key> <g> <r> <a> : "α"    U03B1    # GREEK SMALL LETTER ALPHA
+<Multi_key> <g> <r> <b> : "β"    U03B2    # GREEK SMALL LETTER BETA
+<Multi_key> <g> <r> <d> : "δ"    U03B4    # GREEK SMALL LETTER DELTA
+<Multi_key> <g> <r> <e> : "ε"    U03B5    # GREEK SMALL LETTER EPSILON
+<Multi_key> <g> <r> <f> : "φ"    U03C6    # GREEK SMALL LETTER PHI
+<Multi_key> <g> <r> <g> : "γ"    U03B3    # GREEK SMALL LETTER GAMMA
+<Multi_key> <g> <r> <h> : "η"    U03B7    # GREEK SMALL LETTER ETA
+<Multi_key> <g> <r> <i> : "ι"    U03B9    # GREEK SMALL LETTER IOTA
+<Multi_key> <g> <r> <k> : "κ"    U03BA    # GREEK SMALL LETTER KAPPA
+<Multi_key> <g> <r> <l> : "λ"    U03BB    # GREEK SMALL LETTER LAMDA
+<Multi_key> <g> <r> <m> : "μ"    U03BC    # GREEK SMALL LETTER MU
+<Multi_key> <g> <r> <n> : "ν"    U03BD    # GREEK SMALL LETTER NU
+<Multi_key> <g> <r> <o> : "ω"    U03C9    # GREEK SMALL LETTER OMEGA
+<Multi_key> <g> <r> <p> : "π"    U03C0    # GREEK SMALL LETTER PI
+<Multi_key> <g> <r> <r> : "ρ"    U03C1    # GREEK SMALL LETTER RHO
+<Multi_key> <g> <r> <s> : "σ"    U03C3    # GREEK SMALL LETTER SIGMA
+<Multi_key> <g> <r> <t> : "τ"    U03C4    # GREEK SMALL LETTER TAU
+<Multi_key> <g> <r> <u> : "υ"    U03C5    # GREEK SMALL LETTER UPSILON
+<Multi_key> <g> <r> <x> : "χ"    U03C7    # GREEK SMALL LETTER CHI
+<Multi_key> <g> <r> <z> : "ζ"    U03B6    # GREEK SMALL LETTER ZETA
+<Multi_key> <i> <m> <p> <b> : "⇔"  # latex \Leftrightarrow
+<Multi_key> <i> <m> <p> <d> : "⇓"  # latex \Downarrow
+<Multi_key> <i> <m> <p> <l> : "⇒"  # latex \Rightarrow
+<Multi_key> <i> <m> <p> <r> : "⇐"  # latex \Leftarrow
+<Multi_key> <i> <m> <p> <u> : "⇑"  # latex \Uparrow
+<Multi_key> <i> <n> : "∈"  # latex \in
+<Multi_key> <i> <n> <0> : "∈0"  # latex \in
+<Multi_key> <i> <n> <1> : "∈1"  # latex \in
+<Multi_key> <i> <n> <2> : "∈2"  # latex \in
+<Multi_key> <i> <n> <3> : "∈3"  # latex \in
+<Multi_key> <i> <n> <4> : "∈4"  # latex \in
+<Multi_key> <i> <n> <5> : "∈5"  # latex \in
+<Multi_key> <i> <n> <6> : "∈6"  # latex \in
+<Multi_key> <i> <n> <7> : "∈7"  # latex \in
+<Multi_key> <i> <n> <8> : "∈8"  # latex \in
+<Multi_key> <i> <n> <9> : "∈9"  # latex \in
+<Multi_key> <i> <n> <A> : "∈A"  # latex \in
+<Multi_key> <i> <n> <B> : "∈B"  # latex \in
+<Multi_key> <i> <n> <C> : "∈C"  # latex \in
+<Multi_key> <i> <n> <D> : "∈D"  # latex \in
+<Multi_key> <i> <n> <E> : "∈E"  # latex \in
+<Multi_key> <i> <n> <F> : "∈F"  # latex \in
+<Multi_key> <i> <n> <G> : "∈G"  # latex \in
+<Multi_key> <i> <n> <H> : "∈H"  # latex \in
+<Multi_key> <i> <n> <I> : "∈I"  # latex \in
+<Multi_key> <i> <n> <J> : "∈J"  # latex \in
+<Multi_key> <i> <n> <K> : "∈K"  # latex \in
+<Multi_key> <i> <n> <L> : "∈L"  # latex \in
+<Multi_key> <i> <n> <M> : "∈M"  # latex \in
+<Multi_key> <i> <n> <N> : "∈N"  # latex \in
+<Multi_key> <i> <n> <O> : "∈O"  # latex \in
+<Multi_key> <i> <n> <P> : "∈P"  # latex \in
+<Multi_key> <i> <n> <Q> : "∈Q"  # latex \in
+<Multi_key> <i> <n> <R> : "∈R"  # latex \in
+<Multi_key> <i> <n> <S> : "∈S"  # latex \in
+<Multi_key> <i> <n> <T> : "∈T"  # latex \in
+<Multi_key> <i> <n> <U> : "∈U"  # latex \in
+<Multi_key> <i> <n> <V> : "∈V"  # latex \in
+<Multi_key> <i> <n> <W> : "∈W"  # latex \in
+<Multi_key> <i> <n> <X> : "∈X"  # latex \in
+<Multi_key> <i> <n> <Y> : "∈Y"  # latex \in
+<Multi_key> <i> <n> <Z> : "∈Z"  # latex \in
+<Multi_key> <i> <n> <a> : "∈a"  # latex \in
+<Multi_key> <i> <n> <b> : "∈b"  # latex \in
+<Multi_key> <i> <n> <backslash> : "∈\"#"  # latex \in
+<Multi_key> <i> <n> <c> : "∈c"  # latex \in
+<Multi_key> <i> <n> <d> : "∈d"  # latex \in
+<Multi_key> <i> <n> <e> : "∈e"  # latex \in
+<Multi_key> <i> <n> <f> : "∞"  # latex \infty
+<Multi_key> <i> <n> <g> : "∈g"  # latex \in
+<Multi_key> <i> <n> <h> : "∈h"  # latex \in
+<Multi_key> <i> <n> <i> : "∈i"  # latex \in
+<Multi_key> <i> <n> <j> : "∈j"  # latex \in
+<Multi_key> <i> <n> <k> : "∈k"  # latex \in
+<Multi_key> <i> <n> <l> : "∈l"  # latex \in
+<Multi_key> <i> <n> <m> : "∈m"  # latex \in
+<Multi_key> <i> <n> <n> : "∈n"  # latex \in
+<Multi_key> <i> <n> <o> : "∈o"  # latex \in
+<Multi_key> <i> <n> <p> : "∈p"  # latex \in
+<Multi_key> <i> <n> <q> : "∈q"  # latex \in
+<Multi_key> <i> <n> <r> : "∈r"  # latex \in
+<Multi_key> <i> <n> <s> : "∈s"  # latex \in
+<Multi_key> <i> <n> <slash> : "∈/"  # latex \in
+<Multi_key> <i> <n> <space> : "∈ "  # latex \in
+<Multi_key> <i> <n> <t> : "∈t"  # latex \in
+<Multi_key> <i> <n> <u> : "∈u"  # latex \in
+<Multi_key> <i> <n> <underscore> : "∈_"  # latex \in
+<Multi_key> <i> <n> <v> : "∈v"  # latex \in
+<Multi_key> <i> <n> <w> : "∈w"  # latex \in
+<Multi_key> <i> <n> <x> : "∈x"  # latex \in
+<Multi_key> <i> <n> <y> : "∈y"  # latex \in
+<Multi_key> <i> <n> <z> : "∈z"  # latex \in
+<Multi_key> <l> : "ℓ"  # latex \ell
+<Multi_key> <l> <0> : "ℓ0"  # latex \ell
+<Multi_key> <l> <1> : "ℓ1"  # latex \ell
+<Multi_key> <l> <2> : "ℓ2"  # latex \ell
+<Multi_key> <l> <3> : "ℓ3"  # latex \ell
+<Multi_key> <l> <4> : "ℓ4"  # latex \ell
+<Multi_key> <l> <5> : "ℓ5"  # latex \ell
+<Multi_key> <l> <6> : "ℓ6"  # latex \ell
+<Multi_key> <l> <7> : "ℓ7"  # latex \ell
+<Multi_key> <l> <8> : "ℓ8"  # latex \ell
+<Multi_key> <l> <9> : "ℓ9"  # latex \ell
+<Multi_key> <l> <A> : "ℓA"  # latex \ell
+<Multi_key> <l> <B> : "ℓB"  # latex \ell
+<Multi_key> <l> <C> : "ℓC"  # latex \ell
+<Multi_key> <l> <D> : "ℓD"  # latex \ell
+<Multi_key> <l> <E> : "ℓE"  # latex \ell
+<Multi_key> <l> <F> : "ℓF"  # latex \ell
+<Multi_key> <l> <G> : "ℓG"  # latex \ell
+<Multi_key> <l> <H> : "ℓH"  # latex \ell
+<Multi_key> <l> <I> : "ℓI"  # latex \ell
+<Multi_key> <l> <J> : "ℓJ"  # latex \ell
+<Multi_key> <l> <K> : "ℓK"  # latex \ell
+<Multi_key> <l> <L> : "ℓL"  # latex \ell
+<Multi_key> <l> <M> : "ℓM"  # latex \ell
+<Multi_key> <l> <N> : "ℓN"  # latex \ell
+<Multi_key> <l> <O> : "ℓO"  # latex \ell
+<Multi_key> <l> <P> : "ℓP"  # latex \ell
+<Multi_key> <l> <Q> : "ℓQ"  # latex \ell
+<Multi_key> <l> <R> : "ℓR"  # latex \ell
+<Multi_key> <l> <S> : "ℓS"  # latex \ell
+<Multi_key> <l> <T> : "ℓT"  # latex \ell
+<Multi_key> <l> <U> : "ℓU"  # latex \ell
+<Multi_key> <l> <V> : "ℓV"  # latex \ell
+<Multi_key> <l> <W> : "ℓW"  # latex \ell
+<Multi_key> <l> <X> : "ℓX"  # latex \ell
+<Multi_key> <l> <Y> : "ℓY"  # latex \ell
+<Multi_key> <l> <Z> : "ℓZ"  # latex \ell
+<Multi_key> <l> <a> : "ℓa"  # latex \ell
+<Multi_key> <l> <a> <0> : "ℓa0"  # latex \ell
+<Multi_key> <l> <a> <1> : "ℓa1"  # latex \ell
+<Multi_key> <l> <a> <2> : "ℓa2"  # latex \ell
+<Multi_key> <l> <a> <3> : "ℓa3"  # latex \ell
+<Multi_key> <l> <a> <4> : "ℓa4"  # latex \ell
+<Multi_key> <l> <a> <5> : "ℓa5"  # latex \ell
+<Multi_key> <l> <a> <6> : "ℓa6"  # latex \ell
+<Multi_key> <l> <a> <7> : "ℓa7"  # latex \ell
+<Multi_key> <l> <a> <8> : "ℓa8"  # latex \ell
+<Multi_key> <l> <a> <9> : "ℓa9"  # latex \ell
+<Multi_key> <l> <a> <A> : "ℓaA"  # latex \ell
+<Multi_key> <l> <a> <B> : "ℓaB"  # latex \ell
+<Multi_key> <l> <a> <C> : "ℓaC"  # latex \ell
+<Multi_key> <l> <a> <D> : "ℓaD"  # latex \ell
+<Multi_key> <l> <a> <E> : "ℓaE"  # latex \ell
+<Multi_key> <l> <a> <F> : "ℓaF"  # latex \ell
+<Multi_key> <l> <a> <G> : "ℓaG"  # latex \ell
+<Multi_key> <l> <a> <H> : "ℓaH"  # latex \ell
+<Multi_key> <l> <a> <I> : "ℓaI"  # latex \ell
+<Multi_key> <l> <a> <J> : "ℓaJ"  # latex \ell
+<Multi_key> <l> <a> <K> : "ℓaK"  # latex \ell
+<Multi_key> <l> <a> <L> : "ℓaL"  # latex \ell
+<Multi_key> <l> <a> <M> : "ℓaM"  # latex \ell
+<Multi_key> <l> <a> <N> : "ℓaN"  # latex \ell
+<Multi_key> <l> <a> <O> : "ℓaO"  # latex \ell
+<Multi_key> <l> <a> <P> : "ℓaP"  # latex \ell
+<Multi_key> <l> <a> <Q> : "ℓaQ"  # latex \ell
+<Multi_key> <l> <a> <R> : "ℓaR"  # latex \ell
+<Multi_key> <l> <a> <S> : "ℓaS"  # latex \ell
+<Multi_key> <l> <a> <T> : "ℓaT"  # latex \ell
+<Multi_key> <l> <a> <U> : "ℓaU"  # latex \ell
+<Multi_key> <l> <a> <V> : "ℓaV"  # latex \ell
+<Multi_key> <l> <a> <W> : "ℓaW"  # latex \ell
+<Multi_key> <l> <a> <X> : "ℓaX"  # latex \ell
+<Multi_key> <l> <a> <Y> : "ℓaY"  # latex \ell
+<Multi_key> <l> <a> <Z> : "ℓaZ"  # latex \ell
+<Multi_key> <l> <a> <a> : "ℓaa"  # latex \ell
+<Multi_key> <l> <a> <b> : "ℓab"  # latex \ell
+<Multi_key> <l> <a> <backslash> : "ℓa\"#"  # latex \ell
+<Multi_key> <l> <a> <c> : "ℓac"  # latex \ell
+<Multi_key> <l> <a> <d> : "ℓad"  # latex \ell
+<Multi_key> <l> <a> <e> : "ℓae"  # latex \ell
+<Multi_key> <l> <a> <f> : "ℓaf"  # latex \ell
+<Multi_key> <l> <a> <g> : "ℓag"  # latex \ell
+<Multi_key> <l> <a> <h> : "ℓah"  # latex \ell
+<Multi_key> <l> <a> <i> : "ℓai"  # latex \ell
+<Multi_key> <l> <a> <j> : "ℓaj"  # latex \ell
+<Multi_key> <l> <a> <k> : "ℓak"  # latex \ell
+<Multi_key> <l> <a> <l> : "ℓal"  # latex \ell
+<Multi_key> <l> <a> <m> : "ℓam"  # latex \ell
+<Multi_key> <l> <a> <n> : "ℓan"  # latex \ell
+<Multi_key> <l> <a> <n> <0> : "ℓan0"  # latex \ell
+<Multi_key> <l> <a> <n> <1> : "ℓan1"  # latex \ell
+<Multi_key> <l> <a> <n> <2> : "ℓan2"  # latex \ell
+<Multi_key> <l> <a> <n> <3> : "ℓan3"  # latex \ell
+<Multi_key> <l> <a> <n> <4> : "ℓan4"  # latex \ell
+<Multi_key> <l> <a> <n> <5> : "ℓan5"  # latex \ell
+<Multi_key> <l> <a> <n> <6> : "ℓan6"  # latex \ell
+<Multi_key> <l> <a> <n> <7> : "ℓan7"  # latex \ell
+<Multi_key> <l> <a> <n> <8> : "ℓan8"  # latex \ell
+<Multi_key> <l> <a> <n> <9> : "ℓan9"  # latex \ell
+<Multi_key> <l> <a> <n> <A> : "ℓanA"  # latex \ell
+<Multi_key> <l> <a> <n> <B> : "ℓanB"  # latex \ell
+<Multi_key> <l> <a> <n> <C> : "ℓanC"  # latex \ell
+<Multi_key> <l> <a> <n> <D> : "ℓanD"  # latex \ell
+<Multi_key> <l> <a> <n> <E> : "ℓanE"  # latex \ell
+<Multi_key> <l> <a> <n> <F> : "ℓanF"  # latex \ell
+<Multi_key> <l> <a> <n> <G> : "ℓanG"  # latex \ell
+<Multi_key> <l> <a> <n> <H> : "ℓanH"  # latex \ell
+<Multi_key> <l> <a> <n> <I> : "ℓanI"  # latex \ell
+<Multi_key> <l> <a> <n> <J> : "ℓanJ"  # latex \ell
+<Multi_key> <l> <a> <n> <K> : "ℓanK"  # latex \ell
+<Multi_key> <l> <a> <n> <L> : "ℓanL"  # latex \ell
+<Multi_key> <l> <a> <n> <M> : "ℓanM"  # latex \ell
+<Multi_key> <l> <a> <n> <N> : "ℓanN"  # latex \ell
+<Multi_key> <l> <a> <n> <O> : "ℓanO"  # latex \ell
+<Multi_key> <l> <a> <n> <P> : "ℓanP"  # latex \ell
+<Multi_key> <l> <a> <n> <Q> : "ℓanQ"  # latex \ell
+<Multi_key> <l> <a> <n> <R> : "ℓanR"  # latex \ell
+<Multi_key> <l> <a> <n> <S> : "ℓanS"  # latex \ell
+<Multi_key> <l> <a> <n> <T> : "ℓanT"  # latex \ell
+<Multi_key> <l> <a> <n> <U> : "ℓanU"  # latex \ell
+<Multi_key> <l> <a> <n> <V> : "ℓanV"  # latex \ell
+<Multi_key> <l> <a> <n> <W> : "ℓanW"  # latex \ell
+<Multi_key> <l> <a> <n> <X> : "ℓanX"  # latex \ell
+<Multi_key> <l> <a> <n> <Y> : "ℓanY"  # latex \ell
+<Multi_key> <l> <a> <n> <Z> : "ℓanZ"  # latex \ell
+<Multi_key> <l> <a> <n> <a> : "ℓana"  # latex \ell
+<Multi_key> <l> <a> <n> <b> : "ℓanb"  # latex \ell
+<Multi_key> <l> <a> <n> <backslash> : "ℓan\"#"  # latex \ell
+<Multi_key> <l> <a> <n> <c> : "ℓanc"  # latex \ell
+<Multi_key> <l> <a> <n> <d> : "ℓand"  # latex \ell
+<Multi_key> <l> <a> <n> <e> : "ℓane"  # latex \ell
+<Multi_key> <l> <a> <n> <f> : "ℓanf"  # latex \ell
+<Multi_key> <l> <a> <n> <g> : "ℓang"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <0> : "ℓang0"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <1> : "ℓang1"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <2> : "ℓang2"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <3> : "ℓang3"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <4> : "ℓang4"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <5> : "ℓang5"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <6> : "ℓang6"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <7> : "ℓang7"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <8> : "ℓang8"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <9> : "ℓang9"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <A> : "ℓangA"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <B> : "ℓangB"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <C> : "ℓangC"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <D> : "ℓangD"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <E> : "ℓangE"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <F> : "ℓangF"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <G> : "ℓangG"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <H> : "ℓangH"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <I> : "ℓangI"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <J> : "ℓangJ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <K> : "ℓangK"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <L> : "ℓangL"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <M> : "ℓangM"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <N> : "ℓangN"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <O> : "ℓangO"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <P> : "ℓangP"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <Q> : "ℓangQ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <R> : "ℓangR"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <S> : "ℓangS"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <T> : "ℓangT"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <U> : "ℓangU"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <V> : "ℓangV"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <W> : "ℓangW"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <X> : "ℓangX"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <Y> : "ℓangY"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <Z> : "ℓangZ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <a> : "ℓanga"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <b> : "ℓangb"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <backslash> : "ℓang\"#"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <c> : "ℓangc"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <d> : "ℓangd"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <e> : "ℓange"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <f> : "ℓangf"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <g> : "ℓangg"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <h> : "ℓangh"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <i> : "ℓangi"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <j> : "ℓangj"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <k> : "ℓangk"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> : "ℓangl"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <0> : "ℓangl0"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <1> : "ℓangl1"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <2> : "ℓangl2"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <3> : "ℓangl3"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <4> : "ℓangl4"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <5> : "ℓangl5"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <6> : "ℓangl6"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <7> : "ℓangl7"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <8> : "ℓangl8"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <9> : "ℓangl9"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <A> : "ℓanglA"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <B> : "ℓanglB"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <C> : "ℓanglC"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <D> : "ℓanglD"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <E> : "ℓanglE"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <F> : "ℓanglF"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <G> : "ℓanglG"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <H> : "ℓanglH"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <I> : "ℓanglI"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <J> : "ℓanglJ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <K> : "ℓanglK"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <L> : "ℓanglL"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <M> : "ℓanglM"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <N> : "ℓanglN"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <O> : "ℓanglO"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <P> : "ℓanglP"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <Q> : "ℓanglQ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <R> : "ℓanglR"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <S> : "ℓanglS"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <T> : "ℓanglT"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <U> : "ℓanglU"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <V> : "ℓanglV"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <W> : "ℓanglW"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <X> : "ℓanglX"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <Y> : "ℓanglY"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <Z> : "ℓanglZ"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <a> : "ℓangla"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <b> : "ℓanglb"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <backslash> : "ℓangl\"#"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <c> : "ℓanglc"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <d> : "ℓangld"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <e> : "⟨"  # latex \langle
+<Multi_key> <l> <a> <n> <g> <l> <f> : "ℓanglf"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <g> : "ℓanglg"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <h> : "ℓanglh"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <i> : "ℓangli"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <j> : "ℓanglj"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <k> : "ℓanglk"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <l> : "ℓangll"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <m> : "ℓanglm"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <n> : "ℓangln"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <o> : "ℓanglo"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <p> : "ℓanglp"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <q> : "ℓanglq"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <r> : "ℓanglr"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <s> : "ℓangls"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <slash> : "ℓangl/"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <space> : "ℓangl "  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <t> : "ℓanglt"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <u> : "ℓanglu"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <underscore> : "ℓangl_"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <v> : "ℓanglv"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <w> : "ℓanglw"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <x> : "ℓanglx"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <y> : "ℓangly"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <l> <z> : "ℓanglz"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <m> : "ℓangm"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <n> : "ℓangn"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <o> : "ℓango"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <p> : "ℓangp"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <q> : "ℓangq"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <r> : "ℓangr"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <s> : "ℓangs"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <slash> : "ℓang/"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <space> : "ℓang "  # latex \ell
+<Multi_key> <l> <a> <n> <g> <t> : "ℓangt"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <u> : "ℓangu"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <underscore> : "ℓang_"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <v> : "ℓangv"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <w> : "ℓangw"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <x> : "ℓangx"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <y> : "ℓangy"  # latex \ell
+<Multi_key> <l> <a> <n> <g> <z> : "ℓangz"  # latex \ell
+<Multi_key> <l> <a> <n> <h> : "ℓanh"  # latex \ell
+<Multi_key> <l> <a> <n> <i> : "ℓani"  # latex \ell
+<Multi_key> <l> <a> <n> <j> : "ℓanj"  # latex \ell
+<Multi_key> <l> <a> <n> <k> : "ℓank"  # latex \ell
+<Multi_key> <l> <a> <n> <l> : "ℓanl"  # latex \ell
+<Multi_key> <l> <a> <n> <m> : "ℓanm"  # latex \ell
+<Multi_key> <l> <a> <n> <n> : "ℓann"  # latex \ell
+<Multi_key> <l> <a> <n> <o> : "ℓano"  # latex \ell
+<Multi_key> <l> <a> <n> <p> : "ℓanp"  # latex \ell
+<Multi_key> <l> <a> <n> <q> : "ℓanq"  # latex \ell
+<Multi_key> <l> <a> <n> <r> : "ℓanr"  # latex \ell
+<Multi_key> <l> <a> <n> <s> : "ℓans"  # latex \ell
+<Multi_key> <l> <a> <n> <slash> : "ℓan/"  # latex \ell
+<Multi_key> <l> <a> <n> <space> : "ℓan "  # latex \ell
+<Multi_key> <l> <a> <n> <t> : "ℓant"  # latex \ell
+<Multi_key> <l> <a> <n> <u> : "ℓanu"  # latex \ell
+<Multi_key> <l> <a> <n> <underscore> : "ℓan_"  # latex \ell
+<Multi_key> <l> <a> <n> <v> : "ℓanv"  # latex \ell
+<Multi_key> <l> <a> <n> <w> : "ℓanw"  # latex \ell
+<Multi_key> <l> <a> <n> <x> : "ℓanx"  # latex \ell
+<Multi_key> <l> <a> <n> <y> : "ℓany"  # latex \ell
+<Multi_key> <l> <a> <n> <z> : "ℓanz"  # latex \ell
+<Multi_key> <l> <a> <o> : "ℓao"  # latex \ell
+<Multi_key> <l> <a> <p> : "ℓap"  # latex \ell
+<Multi_key> <l> <a> <q> : "ℓaq"  # latex \ell
+<Multi_key> <l> <a> <r> : "ℓar"  # latex \ell
+<Multi_key> <l> <a> <s> : "ℓas"  # latex \ell
+<Multi_key> <l> <a> <slash> : "ℓa/"  # latex \ell
+<Multi_key> <l> <a> <space> : "ℓa "  # latex \ell
+<Multi_key> <l> <a> <t> : "ℓat"  # latex \ell
+<Multi_key> <l> <a> <u> : "ℓau"  # latex \ell
+<Multi_key> <l> <a> <underscore> : "ℓa_"  # latex \ell
+<Multi_key> <l> <a> <v> : "ℓav"  # latex \ell
+<Multi_key> <l> <a> <w> : "ℓaw"  # latex \ell
+<Multi_key> <l> <a> <x> : "ℓax"  # latex \ell
+<Multi_key> <l> <a> <y> : "ℓay"  # latex \ell
+<Multi_key> <l> <a> <z> : "ℓaz"  # latex \ell
+<Multi_key> <l> <b> : "ℓb"  # latex \ell
+<Multi_key> <l> <backslash> : "ℓ\"#"  # latex \ell
+<Multi_key> <l> <c> : "ℓc"  # latex \ell
+<Multi_key> <l> <d> : "ℓd"  # latex \ell
+<Multi_key> <l> <d> <0> : "ℓd0"  # latex \ell
+<Multi_key> <l> <d> <1> : "ℓd1"  # latex \ell
+<Multi_key> <l> <d> <2> : "ℓd2"  # latex \ell
+<Multi_key> <l> <d> <3> : "ℓd3"  # latex \ell
+<Multi_key> <l> <d> <4> : "ℓd4"  # latex \ell
+<Multi_key> <l> <d> <5> : "ℓd5"  # latex \ell
+<Multi_key> <l> <d> <6> : "ℓd6"  # latex \ell
+<Multi_key> <l> <d> <7> : "ℓd7"  # latex \ell
+<Multi_key> <l> <d> <8> : "ℓd8"  # latex \ell
+<Multi_key> <l> <d> <9> : "ℓd9"  # latex \ell
+<Multi_key> <l> <d> <A> : "ℓdA"  # latex \ell
+<Multi_key> <l> <d> <B> : "ℓdB"  # latex \ell
+<Multi_key> <l> <d> <C> : "ℓdC"  # latex \ell
+<Multi_key> <l> <d> <D> : "ℓdD"  # latex \ell
+<Multi_key> <l> <d> <E> : "ℓdE"  # latex \ell
+<Multi_key> <l> <d> <F> : "ℓdF"  # latex \ell
+<Multi_key> <l> <d> <G> : "ℓdG"  # latex \ell
+<Multi_key> <l> <d> <H> : "ℓdH"  # latex \ell
+<Multi_key> <l> <d> <I> : "ℓdI"  # latex \ell
+<Multi_key> <l> <d> <J> : "ℓdJ"  # latex \ell
+<Multi_key> <l> <d> <K> : "ℓdK"  # latex \ell
+<Multi_key> <l> <d> <L> : "ℓdL"  # latex \ell
+<Multi_key> <l> <d> <M> : "ℓdM"  # latex \ell
+<Multi_key> <l> <d> <N> : "ℓdN"  # latex \ell
+<Multi_key> <l> <d> <O> : "ℓdO"  # latex \ell
+<Multi_key> <l> <d> <P> : "ℓdP"  # latex \ell
+<Multi_key> <l> <d> <Q> : "ℓdQ"  # latex \ell
+<Multi_key> <l> <d> <R> : "ℓdR"  # latex \ell
+<Multi_key> <l> <d> <S> : "ℓdS"  # latex \ell
+<Multi_key> <l> <d> <T> : "ℓdT"  # latex \ell
+<Multi_key> <l> <d> <U> : "ℓdU"  # latex \ell
+<Multi_key> <l> <d> <V> : "ℓdV"  # latex \ell
+<Multi_key> <l> <d> <W> : "ℓdW"  # latex \ell
+<Multi_key> <l> <d> <X> : "ℓdX"  # latex \ell
+<Multi_key> <l> <d> <Y> : "ℓdY"  # latex \ell
+<Multi_key> <l> <d> <Z> : "ℓdZ"  # latex \ell
+<Multi_key> <l> <d> <a> : "ℓda"  # latex \ell
+<Multi_key> <l> <d> <b> : "ℓdb"  # latex \ell
+<Multi_key> <l> <d> <backslash> : "ℓd\"#"  # latex \ell
+<Multi_key> <l> <d> <c> : "ℓdc"  # latex \ell
+<Multi_key> <l> <d> <d> : "ℓdd"  # latex \ell
+<Multi_key> <l> <d> <e> : "ℓde"  # latex \ell
+<Multi_key> <l> <d> <f> : "ℓdf"  # latex \ell
+<Multi_key> <l> <d> <g> : "ℓdg"  # latex \ell
+<Multi_key> <l> <d> <h> : "ℓdh"  # latex \ell
+<Multi_key> <l> <d> <i> : "ℓdi"  # latex \ell
+<Multi_key> <l> <d> <j> : "ℓdj"  # latex \ell
+<Multi_key> <l> <d> <k> : "ℓdk"  # latex \ell
+<Multi_key> <l> <d> <l> : "ℓdl"  # latex \ell
+<Multi_key> <l> <d> <m> : "ℓdm"  # latex \ell
+<Multi_key> <l> <d> <n> : "ℓdn"  # latex \ell
+<Multi_key> <l> <d> <o> : "ℓdo"  # latex \ell
+<Multi_key> <l> <d> <o> <0> : "ℓdo0"  # latex \ell
+<Multi_key> <l> <d> <o> <1> : "ℓdo1"  # latex \ell
+<Multi_key> <l> <d> <o> <2> : "ℓdo2"  # latex \ell
+<Multi_key> <l> <d> <o> <3> : "ℓdo3"  # latex \ell
+<Multi_key> <l> <d> <o> <4> : "ℓdo4"  # latex \ell
+<Multi_key> <l> <d> <o> <5> : "ℓdo5"  # latex \ell
+<Multi_key> <l> <d> <o> <6> : "ℓdo6"  # latex \ell
+<Multi_key> <l> <d> <o> <7> : "ℓdo7"  # latex \ell
+<Multi_key> <l> <d> <o> <8> : "ℓdo8"  # latex \ell
+<Multi_key> <l> <d> <o> <9> : "ℓdo9"  # latex \ell
+<Multi_key> <l> <d> <o> <A> : "ℓdoA"  # latex \ell
+<Multi_key> <l> <d> <o> <B> : "ℓdoB"  # latex \ell
+<Multi_key> <l> <d> <o> <C> : "ℓdoC"  # latex \ell
+<Multi_key> <l> <d> <o> <D> : "ℓdoD"  # latex \ell
+<Multi_key> <l> <d> <o> <E> : "ℓdoE"  # latex \ell
+<Multi_key> <l> <d> <o> <F> : "ℓdoF"  # latex \ell
+<Multi_key> <l> <d> <o> <G> : "ℓdoG"  # latex \ell
+<Multi_key> <l> <d> <o> <H> : "ℓdoH"  # latex \ell
+<Multi_key> <l> <d> <o> <I> : "ℓdoI"  # latex \ell
+<Multi_key> <l> <d> <o> <J> : "ℓdoJ"  # latex \ell
+<Multi_key> <l> <d> <o> <K> : "ℓdoK"  # latex \ell
+<Multi_key> <l> <d> <o> <L> : "ℓdoL"  # latex \ell
+<Multi_key> <l> <d> <o> <M> : "ℓdoM"  # latex \ell
+<Multi_key> <l> <d> <o> <N> : "ℓdoN"  # latex \ell
+<Multi_key> <l> <d> <o> <O> : "ℓdoO"  # latex \ell
+<Multi_key> <l> <d> <o> <P> : "ℓdoP"  # latex \ell
+<Multi_key> <l> <d> <o> <Q> : "ℓdoQ"  # latex \ell
+<Multi_key> <l> <d> <o> <R> : "ℓdoR"  # latex \ell
+<Multi_key> <l> <d> <o> <S> : "ℓdoS"  # latex \ell
+<Multi_key> <l> <d> <o> <T> : "ℓdoT"  # latex \ell
+<Multi_key> <l> <d> <o> <U> : "ℓdoU"  # latex \ell
+<Multi_key> <l> <d> <o> <V> : "ℓdoV"  # latex \ell
+<Multi_key> <l> <d> <o> <W> : "ℓdoW"  # latex \ell
+<Multi_key> <l> <d> <o> <X> : "ℓdoX"  # latex \ell
+<Multi_key> <l> <d> <o> <Y> : "ℓdoY"  # latex \ell
+<Multi_key> <l> <d> <o> <Z> : "ℓdoZ"  # latex \ell
+<Multi_key> <l> <d> <o> <a> : "ℓdoa"  # latex \ell
+<Multi_key> <l> <d> <o> <b> : "ℓdob"  # latex \ell
+<Multi_key> <l> <d> <o> <backslash> : "ℓdo\"#"  # latex \ell
+<Multi_key> <l> <d> <o> <c> : "ℓdoc"  # latex \ell
+<Multi_key> <l> <d> <o> <d> : "ℓdod"  # latex \ell
+<Multi_key> <l> <d> <o> <e> : "ℓdoe"  # latex \ell
+<Multi_key> <l> <d> <o> <f> : "ℓdof"  # latex \ell
+<Multi_key> <l> <d> <o> <g> : "ℓdog"  # latex \ell
+<Multi_key> <l> <d> <o> <h> : "ℓdoh"  # latex \ell
+<Multi_key> <l> <d> <o> <i> : "ℓdoi"  # latex \ell
+<Multi_key> <l> <d> <o> <j> : "ℓdoj"  # latex \ell
+<Multi_key> <l> <d> <o> <k> : "ℓdok"  # latex \ell
+<Multi_key> <l> <d> <o> <l> : "ℓdol"  # latex \ell
+<Multi_key> <l> <d> <o> <m> : "ℓdom"  # latex \ell
+<Multi_key> <l> <d> <o> <n> : "ℓdon"  # latex \ell
+<Multi_key> <l> <d> <o> <o> : "ℓdoo"  # latex \ell
+<Multi_key> <l> <d> <o> <p> : "ℓdop"  # latex \ell
+<Multi_key> <l> <d> <o> <q> : "ℓdoq"  # latex \ell
+<Multi_key> <l> <d> <o> <r> : "ℓdor"  # latex \ell
+<Multi_key> <l> <d> <o> <s> : "ℓdos"  # latex \ell
+<Multi_key> <l> <d> <o> <slash> : "ℓdo/"  # latex \ell
+<Multi_key> <l> <d> <o> <space> : "ℓdo "  # latex \ell
+<Multi_key> <l> <d> <o> <t> : "ℓdot"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <0> : "ℓdot0"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <1> : "ℓdot1"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <2> : "ℓdot2"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <3> : "ℓdot3"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <4> : "ℓdot4"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <5> : "ℓdot5"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <6> : "ℓdot6"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <7> : "ℓdot7"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <8> : "ℓdot8"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <9> : "ℓdot9"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <A> : "ℓdotA"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <B> : "ℓdotB"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <C> : "ℓdotC"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <D> : "ℓdotD"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <E> : "ℓdotE"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <F> : "ℓdotF"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <G> : "ℓdotG"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <H> : "ℓdotH"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <I> : "ℓdotI"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <J> : "ℓdotJ"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <K> : "ℓdotK"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <L> : "ℓdotL"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <M> : "ℓdotM"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <N> : "ℓdotN"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <O> : "ℓdotO"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <P> : "ℓdotP"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <Q> : "ℓdotQ"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <R> : "ℓdotR"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <S> : "ℓdotS"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <T> : "ℓdotT"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <U> : "ℓdotU"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <V> : "ℓdotV"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <W> : "ℓdotW"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <X> : "ℓdotX"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <Y> : "ℓdotY"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <Z> : "ℓdotZ"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <a> : "ℓdota"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <b> : "ℓdotb"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <backslash> : "ℓdot\"#"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <c> : "ℓdotc"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <d> : "ℓdotd"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <e> : "ℓdote"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <f> : "ℓdotf"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <g> : "ℓdotg"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <h> : "ℓdoth"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <i> : "ℓdoti"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <j> : "ℓdotj"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <k> : "ℓdotk"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <l> : "ℓdotl"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <m> : "ℓdotm"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <n> : "ℓdotn"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <o> : "ℓdoto"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <p> : "ℓdotp"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <q> : "ℓdotq"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <r> : "ℓdotr"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <s> : "…"  # latex \ldots
+<Multi_key> <l> <d> <o> <t> <slash> : "ℓdot/"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <space> : "ℓdot "  # latex \ell
+<Multi_key> <l> <d> <o> <t> <t> : "ℓdott"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <u> : "ℓdotu"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <underscore> : "ℓdot_"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <v> : "ℓdotv"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <w> : "ℓdotw"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <x> : "ℓdotx"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <y> : "ℓdoty"  # latex \ell
+<Multi_key> <l> <d> <o> <t> <z> : "ℓdotz"  # latex \ell
+<Multi_key> <l> <d> <o> <u> : "ℓdou"  # latex \ell
+<Multi_key> <l> <d> <o> <underscore> : "ℓdo_"  # latex \ell
+<Multi_key> <l> <d> <o> <v> : "ℓdov"  # latex \ell
+<Multi_key> <l> <d> <o> <w> : "ℓdow"  # latex \ell
+<Multi_key> <l> <d> <o> <x> : "ℓdox"  # latex \ell
+<Multi_key> <l> <d> <o> <y> : "ℓdoy"  # latex \ell
+<Multi_key> <l> <d> <o> <z> : "ℓdoz"  # latex \ell
+<Multi_key> <l> <d> <p> : "ℓdp"  # latex \ell
+<Multi_key> <l> <d> <q> : "ℓdq"  # latex \ell
+<Multi_key> <l> <d> <r> : "ℓdr"  # latex \ell
+<Multi_key> <l> <d> <s> : "ℓds"  # latex \ell
+<Multi_key> <l> <d> <slash> : "ℓd/"  # latex \ell
+<Multi_key> <l> <d> <space> : "ℓd "  # latex \ell
+<Multi_key> <l> <d> <t> : "ℓdt"  # latex \ell
+<Multi_key> <l> <d> <u> : "ℓdu"  # latex \ell
+<Multi_key> <l> <d> <underscore> : "ℓd_"  # latex \ell
+<Multi_key> <l> <d> <v> : "ℓdv"  # latex \ell
+<Multi_key> <l> <d> <w> : "ℓdw"  # latex \ell
+<Multi_key> <l> <d> <x> : "ℓdx"  # latex \ell
+<Multi_key> <l> <d> <y> : "ℓdy"  # latex \ell
+<Multi_key> <l> <d> <z> : "ℓdz"  # latex \ell
+<Multi_key> <l> <e> : "ℓe"  # latex \ell
+<Multi_key> <l> <e> <0> : "ℓe0"  # latex \ell
+<Multi_key> <l> <e> <1> : "ℓe1"  # latex \ell
+<Multi_key> <l> <e> <2> : "ℓe2"  # latex \ell
+<Multi_key> <l> <e> <3> : "ℓe3"  # latex \ell
+<Multi_key> <l> <e> <4> : "ℓe4"  # latex \ell
+<Multi_key> <l> <e> <5> : "ℓe5"  # latex \ell
+<Multi_key> <l> <e> <6> : "ℓe6"  # latex \ell
+<Multi_key> <l> <e> <7> : "ℓe7"  # latex \ell
+<Multi_key> <l> <e> <8> : "ℓe8"  # latex \ell
+<Multi_key> <l> <e> <9> : "ℓe9"  # latex \ell
+<Multi_key> <l> <e> <A> : "ℓeA"  # latex \ell
+<Multi_key> <l> <e> <B> : "ℓeB"  # latex \ell
+<Multi_key> <l> <e> <C> : "ℓeC"  # latex \ell
+<Multi_key> <l> <e> <D> : "ℓeD"  # latex \ell
+<Multi_key> <l> <e> <E> : "ℓeE"  # latex \ell
+<Multi_key> <l> <e> <F> : "ℓeF"  # latex \ell
+<Multi_key> <l> <e> <G> : "ℓeG"  # latex \ell
+<Multi_key> <l> <e> <H> : "ℓeH"  # latex \ell
+<Multi_key> <l> <e> <I> : "ℓeI"  # latex \ell
+<Multi_key> <l> <e> <J> : "ℓeJ"  # latex \ell
+<Multi_key> <l> <e> <K> : "ℓeK"  # latex \ell
+<Multi_key> <l> <e> <L> : "ℓeL"  # latex \ell
+<Multi_key> <l> <e> <M> : "ℓeM"  # latex \ell
+<Multi_key> <l> <e> <N> : "ℓeN"  # latex \ell
+<Multi_key> <l> <e> <O> : "ℓeO"  # latex \ell
+<Multi_key> <l> <e> <P> : "ℓeP"  # latex \ell
+<Multi_key> <l> <e> <Q> : "ℓeQ"  # latex \ell
+<Multi_key> <l> <e> <R> : "ℓeR"  # latex \ell
+<Multi_key> <l> <e> <S> : "ℓeS"  # latex \ell
+<Multi_key> <l> <e> <T> : "ℓeT"  # latex \ell
+<Multi_key> <l> <e> <U> : "ℓeU"  # latex \ell
+<Multi_key> <l> <e> <V> : "ℓeV"  # latex \ell
+<Multi_key> <l> <e> <W> : "ℓeW"  # latex \ell
+<Multi_key> <l> <e> <X> : "ℓeX"  # latex \ell
+<Multi_key> <l> <e> <Y> : "ℓeY"  # latex \ell
+<Multi_key> <l> <e> <Z> : "ℓeZ"  # latex \ell
+<Multi_key> <l> <e> <a> : "ℓea"  # latex \ell
+<Multi_key> <l> <e> <a> <0> : "ℓea0"  # latex \ell
+<Multi_key> <l> <e> <a> <1> : "ℓea1"  # latex \ell
+<Multi_key> <l> <e> <a> <2> : "ℓea2"  # latex \ell
+<Multi_key> <l> <e> <a> <3> : "ℓea3"  # latex \ell
+<Multi_key> <l> <e> <a> <4> : "ℓea4"  # latex \ell
+<Multi_key> <l> <e> <a> <5> : "ℓea5"  # latex \ell
+<Multi_key> <l> <e> <a> <6> : "ℓea6"  # latex \ell
+<Multi_key> <l> <e> <a> <7> : "ℓea7"  # latex \ell
+<Multi_key> <l> <e> <a> <8> : "ℓea8"  # latex \ell
+<Multi_key> <l> <e> <a> <9> : "ℓea9"  # latex \ell
+<Multi_key> <l> <e> <a> <A> : "ℓeaA"  # latex \ell
+<Multi_key> <l> <e> <a> <B> : "ℓeaB"  # latex \ell
+<Multi_key> <l> <e> <a> <C> : "ℓeaC"  # latex \ell
+<Multi_key> <l> <e> <a> <D> : "ℓeaD"  # latex \ell
+<Multi_key> <l> <e> <a> <E> : "ℓeaE"  # latex \ell
+<Multi_key> <l> <e> <a> <F> : "ℓeaF"  # latex \ell
+<Multi_key> <l> <e> <a> <G> : "ℓeaG"  # latex \ell
+<Multi_key> <l> <e> <a> <H> : "ℓeaH"  # latex \ell
+<Multi_key> <l> <e> <a> <I> : "ℓeaI"  # latex \ell
+<Multi_key> <l> <e> <a> <J> : "ℓeaJ"  # latex \ell
+<Multi_key> <l> <e> <a> <K> : "ℓeaK"  # latex \ell
+<Multi_key> <l> <e> <a> <L> : "ℓeaL"  # latex \ell
+<Multi_key> <l> <e> <a> <M> : "ℓeaM"  # latex \ell
+<Multi_key> <l> <e> <a> <N> : "ℓeaN"  # latex \ell
+<Multi_key> <l> <e> <a> <O> : "ℓeaO"  # latex \ell
+<Multi_key> <l> <e> <a> <P> : "ℓeaP"  # latex \ell
+<Multi_key> <l> <e> <a> <Q> : "ℓeaQ"  # latex \ell
+<Multi_key> <l> <e> <a> <R> : "ℓeaR"  # latex \ell
+<Multi_key> <l> <e> <a> <S> : "ℓeaS"  # latex \ell
+<Multi_key> <l> <e> <a> <T> : "ℓeaT"  # latex \ell
+<Multi_key> <l> <e> <a> <U> : "ℓeaU"  # latex \ell
+<Multi_key> <l> <e> <a> <V> : "ℓeaV"  # latex \ell
+<Multi_key> <l> <e> <a> <W> : "ℓeaW"  # latex \ell
+<Multi_key> <l> <e> <a> <X> : "ℓeaX"  # latex \ell
+<Multi_key> <l> <e> <a> <Y> : "ℓeaY"  # latex \ell
+<Multi_key> <l> <e> <a> <Z> : "ℓeaZ"  # latex \ell
+<Multi_key> <l> <e> <a> <a> : "ℓeaa"  # latex \ell
+<Multi_key> <l> <e> <a> <b> : "ℓeab"  # latex \ell
+<Multi_key> <l> <e> <a> <backslash> : "ℓea\"#"  # latex \ell
+<Multi_key> <l> <e> <a> <c> : "ℓeac"  # latex \ell
+<Multi_key> <l> <e> <a> <d> : "ℓead"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <0> : "ℓead0"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <1> : "ℓead1"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <2> : "ℓead2"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <3> : "ℓead3"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <4> : "ℓead4"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <5> : "ℓead5"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <6> : "ℓead6"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <7> : "ℓead7"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <8> : "ℓead8"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <9> : "ℓead9"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <A> : "ℓeadA"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <B> : "ℓeadB"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <C> : "ℓeadC"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <D> : "ℓeadD"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <E> : "ℓeadE"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <F> : "ℓeadF"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <G> : "ℓeadG"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <H> : "ℓeadH"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <I> : "ℓeadI"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <J> : "ℓeadJ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <K> : "ℓeadK"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <L> : "ℓeadL"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <M> : "ℓeadM"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <N> : "ℓeadN"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <O> : "ℓeadO"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <P> : "ℓeadP"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <Q> : "ℓeadQ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <R> : "ℓeadR"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <S> : "ℓeadS"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <T> : "ℓeadT"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <U> : "ℓeadU"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <V> : "ℓeadV"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <W> : "ℓeadW"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <X> : "ℓeadX"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <Y> : "ℓeadY"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <Z> : "ℓeadZ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <a> : "ℓeada"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <b> : "ℓeadb"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <backslash> : "ℓead\"#"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <c> : "ℓeadc"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <d> : "ℓeadd"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <e> : "ℓeade"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <f> : "ℓeadf"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <g> : "ℓeadg"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <h> : "ℓeadh"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <i> : "ℓeadi"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <j> : "ℓeadj"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <k> : "ℓeadk"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <l> : "ℓeadl"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <m> : "ℓeadm"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <n> : "ℓeadn"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <o> : "ℓeado"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <p> : "ℓeadp"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <q> : "ℓeadq"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <r> : "ℓeadr"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> : "ℓeads"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <0> : "ℓeads0"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <1> : "ℓeads1"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <2> : "ℓeads2"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <3> : "ℓeads3"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <4> : "ℓeads4"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <5> : "ℓeads5"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <6> : "ℓeads6"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <7> : "ℓeads7"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <8> : "ℓeads8"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <9> : "ℓeads9"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <A> : "ℓeadsA"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <B> : "ℓeadsB"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <C> : "ℓeadsC"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <D> : "ℓeadsD"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <E> : "ℓeadsE"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <F> : "ℓeadsF"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <G> : "ℓeadsG"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <H> : "ℓeadsH"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <I> : "ℓeadsI"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <J> : "ℓeadsJ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <K> : "ℓeadsK"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <L> : "ℓeadsL"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <M> : "ℓeadsM"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <N> : "ℓeadsN"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <O> : "ℓeadsO"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <P> : "ℓeadsP"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <Q> : "ℓeadsQ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <R> : "ℓeadsR"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <S> : "ℓeadsS"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <T> : "ℓeadsT"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <U> : "ℓeadsU"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <V> : "ℓeadsV"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <W> : "ℓeadsW"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <X> : "ℓeadsX"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <Y> : "ℓeadsY"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <Z> : "ℓeadsZ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <a> : "ℓeadsa"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <b> : "ℓeadsb"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <backslash> : "ℓeads\"#"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <c> : "ℓeadsc"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <d> : "ℓeadsd"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <e> : "ℓeadse"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <f> : "ℓeadsf"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <g> : "ℓeadsg"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <h> : "ℓeadsh"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <i> : "ℓeadsi"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <j> : "ℓeadsj"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <k> : "ℓeadsk"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <l> : "ℓeadsl"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <m> : "ℓeadsm"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <n> : "ℓeadsn"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <o> : "ℓeadso"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <p> : "ℓeadsp"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <q> : "ℓeadsq"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <r> : "ℓeadsr"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <s> : "ℓeadss"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <slash> : "ℓeads/"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <space> : "ℓeads "  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> : "ℓeadst"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <0> : "ℓeadst0"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <1> : "ℓeadst1"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <2> : "ℓeadst2"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <3> : "ℓeadst3"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <4> : "ℓeadst4"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <5> : "ℓeadst5"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <6> : "ℓeadst6"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <7> : "ℓeadst7"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <8> : "ℓeadst8"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <9> : "ℓeadst9"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <A> : "ℓeadstA"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <B> : "ℓeadstB"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <C> : "ℓeadstC"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <D> : "ℓeadstD"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <E> : "ℓeadstE"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <F> : "ℓeadstF"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <G> : "ℓeadstG"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <H> : "ℓeadstH"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <I> : "ℓeadstI"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <J> : "ℓeadstJ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <K> : "ℓeadstK"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <L> : "ℓeadstL"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <M> : "ℓeadstM"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <N> : "ℓeadstN"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <O> : "ℓeadstO"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <P> : "ℓeadstP"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <Q> : "ℓeadstQ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <R> : "ℓeadstR"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <S> : "ℓeadstS"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <T> : "ℓeadstT"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <U> : "ℓeadstU"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <V> : "ℓeadstV"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <W> : "ℓeadstW"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <X> : "ℓeadstX"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <Y> : "ℓeadstY"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <Z> : "ℓeadstZ"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <a> : "ℓeadsta"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <b> : "ℓeadstb"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <backslash> : "ℓeadst\"#"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <c> : "ℓeadstc"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <d> : "ℓeadstd"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <e> : "ℓeadste"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <f> : "ℓeadstf"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <g> : "ℓeadstg"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <h> : "ℓeadsth"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <i> : "ℓeadsti"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <j> : "ℓeadstj"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <k> : "ℓeadstk"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <l> : "ℓeadstl"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <m> : "ℓeadstm"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <n> : "ℓeadstn"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <o> : "↝"  # latex \leadsto
+<Multi_key> <l> <e> <a> <d> <s> <t> <p> : "ℓeadstp"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <q> : "ℓeadstq"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <r> : "ℓeadstr"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <s> : "ℓeadsts"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <slash> : "ℓeadst/"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <space> : "ℓeadst "  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <t> : "ℓeadstt"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <u> : "ℓeadstu"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <underscore> : "ℓeadst_"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <v> : "ℓeadstv"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <w> : "ℓeadstw"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <x> : "ℓeadstx"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <y> : "ℓeadsty"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <t> <z> : "ℓeadstz"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <u> : "ℓeadsu"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <underscore> : "ℓeads_"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <v> : "ℓeadsv"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <w> : "ℓeadsw"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <x> : "ℓeadsx"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <y> : "ℓeadsy"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <s> <z> : "ℓeadsz"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <slash> : "ℓead/"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <space> : "ℓead "  # latex \ell
+<Multi_key> <l> <e> <a> <d> <t> : "ℓeadt"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <u> : "ℓeadu"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <underscore> : "ℓead_"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <v> : "ℓeadv"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <w> : "ℓeadw"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <x> : "ℓeadx"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <y> : "ℓeady"  # latex \ell
+<Multi_key> <l> <e> <a> <d> <z> : "ℓeadz"  # latex \ell
+<Multi_key> <l> <e> <a> <e> : "ℓeae"  # latex \ell
+<Multi_key> <l> <e> <a> <f> : "ℓeaf"  # latex \ell
+<Multi_key> <l> <e> <a> <g> : "ℓeag"  # latex \ell
+<Multi_key> <l> <e> <a> <h> : "ℓeah"  # latex \ell
+<Multi_key> <l> <e> <a> <i> : "ℓeai"  # latex \ell
+<Multi_key> <l> <e> <a> <j> : "ℓeaj"  # latex \ell
+<Multi_key> <l> <e> <a> <k> : "ℓeak"  # latex \ell
+<Multi_key> <l> <e> <a> <l> : "ℓeal"  # latex \ell
+<Multi_key> <l> <e> <a> <m> : "ℓeam"  # latex \ell
+<Multi_key> <l> <e> <a> <n> : "ℓean"  # latex \ell
+<Multi_key> <l> <e> <a> <o> : "ℓeao"  # latex \ell
+<Multi_key> <l> <e> <a> <p> : "ℓeap"  # latex \ell
+<Multi_key> <l> <e> <a> <q> : "ℓeaq"  # latex \ell
+<Multi_key> <l> <e> <a> <r> : "ℓear"  # latex \ell
+<Multi_key> <l> <e> <a> <s> : "ℓeas"  # latex \ell
+<Multi_key> <l> <e> <a> <slash> : "ℓea/"  # latex \ell
+<Multi_key> <l> <e> <a> <space> : "ℓea "  # latex \ell
+<Multi_key> <l> <e> <a> <t> : "ℓeat"  # latex \ell
+<Multi_key> <l> <e> <a> <u> : "ℓeau"  # latex \ell
+<Multi_key> <l> <e> <a> <underscore> : "ℓea_"  # latex \ell
+<Multi_key> <l> <e> <a> <v> : "ℓeav"  # latex \ell
+<Multi_key> <l> <e> <a> <w> : "ℓeaw"  # latex \ell
+<Multi_key> <l> <e> <a> <x> : "ℓeax"  # latex \ell
+<Multi_key> <l> <e> <a> <y> : "ℓeay"  # latex \ell
+<Multi_key> <l> <e> <a> <z> : "ℓeaz"  # latex \ell
+<Multi_key> <l> <e> <b> : "ℓeb"  # latex \ell
+<Multi_key> <l> <e> <backslash> : "ℓe\"#"  # latex \ell
+<Multi_key> <l> <e> <c> : "ℓec"  # latex \ell
+<Multi_key> <l> <e> <d> : "ℓed"  # latex \ell
+<Multi_key> <l> <e> <e> : "ℓee"  # latex \ell
+<Multi_key> <l> <e> <f> : "ℓef"  # latex \ell
+<Multi_key> <l> <e> <g> : "ℓeg"  # latex \ell
+<Multi_key> <l> <e> <h> : "ℓeh"  # latex \ell
+<Multi_key> <l> <e> <i> : "ℓei"  # latex \ell
+<Multi_key> <l> <e> <j> : "ℓej"  # latex \ell
+<Multi_key> <l> <e> <k> : "ℓek"  # latex \ell
+<Multi_key> <l> <e> <l> : "ℓel"  # latex \ell
+<Multi_key> <l> <e> <m> : "ℓem"  # latex \ell
+<Multi_key> <l> <e> <n> : "ℓen"  # latex \ell
+<Multi_key> <l> <e> <o> : "ℓeo"  # latex \ell
+<Multi_key> <l> <e> <p> : "ℓep"  # latex \ell
+<Multi_key> <l> <e> <q> : "≤"  # latex \le
+<Multi_key> <l> <e> <r> : "ℓer"  # latex \ell
+<Multi_key> <l> <e> <s> : "ℓes"  # latex \ell
+<Multi_key> <l> <e> <slash> : "ℓe/"  # latex \ell
+<Multi_key> <l> <e> <space> : "ℓe "  # latex \ell
+<Multi_key> <l> <e> <t> : "ℓet"  # latex \ell
+<Multi_key> <l> <e> <u> : "ℓeu"  # latex \ell
+<Multi_key> <l> <e> <underscore> : "ℓe_"  # latex \ell
+<Multi_key> <l> <e> <v> : "ℓev"  # latex \ell
+<Multi_key> <l> <e> <w> : "ℓew"  # latex \ell
+<Multi_key> <l> <e> <x> : "ℓex"  # latex \ell
+<Multi_key> <l> <e> <y> : "ℓey"  # latex \ell
+<Multi_key> <l> <e> <z> : "ℓez"  # latex \ell
+<Multi_key> <l> <f> : "ℓf"  # latex \ell
+<Multi_key> <l> <g> : "ℓg"  # latex \ell
+<Multi_key> <l> <h> : "ℓh"  # latex \ell
+<Multi_key> <l> <h> <0> : "ℓh0"  # latex \ell
+<Multi_key> <l> <h> <1> : "ℓh1"  # latex \ell
+<Multi_key> <l> <h> <2> : "ℓh2"  # latex \ell
+<Multi_key> <l> <h> <3> : "ℓh3"  # latex \ell
+<Multi_key> <l> <h> <4> : "ℓh4"  # latex \ell
+<Multi_key> <l> <h> <5> : "ℓh5"  # latex \ell
+<Multi_key> <l> <h> <6> : "ℓh6"  # latex \ell
+<Multi_key> <l> <h> <7> : "ℓh7"  # latex \ell
+<Multi_key> <l> <h> <8> : "ℓh8"  # latex \ell
+<Multi_key> <l> <h> <9> : "ℓh9"  # latex \ell
+<Multi_key> <l> <h> <A> : "ℓhA"  # latex \ell
+<Multi_key> <l> <h> <B> : "ℓhB"  # latex \ell
+<Multi_key> <l> <h> <C> : "ℓhC"  # latex \ell
+<Multi_key> <l> <h> <D> : "ℓhD"  # latex \ell
+<Multi_key> <l> <h> <E> : "ℓhE"  # latex \ell
+<Multi_key> <l> <h> <F> : "ℓhF"  # latex \ell
+<Multi_key> <l> <h> <G> : "ℓhG"  # latex \ell
+<Multi_key> <l> <h> <H> : "ℓhH"  # latex \ell
+<Multi_key> <l> <h> <I> : "ℓhI"  # latex \ell
+<Multi_key> <l> <h> <J> : "ℓhJ"  # latex \ell
+<Multi_key> <l> <h> <K> : "ℓhK"  # latex \ell
+<Multi_key> <l> <h> <L> : "ℓhL"  # latex \ell
+<Multi_key> <l> <h> <M> : "ℓhM"  # latex \ell
+<Multi_key> <l> <h> <N> : "ℓhN"  # latex \ell
+<Multi_key> <l> <h> <O> : "ℓhO"  # latex \ell
+<Multi_key> <l> <h> <P> : "ℓhP"  # latex \ell
+<Multi_key> <l> <h> <Q> : "ℓhQ"  # latex \ell
+<Multi_key> <l> <h> <R> : "ℓhR"  # latex \ell
+<Multi_key> <l> <h> <S> : "ℓhS"  # latex \ell
+<Multi_key> <l> <h> <T> : "ℓhT"  # latex \ell
+<Multi_key> <l> <h> <U> : "ℓhU"  # latex \ell
+<Multi_key> <l> <h> <V> : "ℓhV"  # latex \ell
+<Multi_key> <l> <h> <W> : "ℓhW"  # latex \ell
+<Multi_key> <l> <h> <X> : "ℓhX"  # latex \ell
+<Multi_key> <l> <h> <Y> : "ℓhY"  # latex \ell
+<Multi_key> <l> <h> <Z> : "ℓhZ"  # latex \ell
+<Multi_key> <l> <h> <a> : "ℓha"  # latex \ell
+<Multi_key> <l> <h> <b> : "ℓhb"  # latex \ell
+<Multi_key> <l> <h> <backslash> : "ℓh\"#"  # latex \ell
+<Multi_key> <l> <h> <c> : "ℓhc"  # latex \ell
+<Multi_key> <l> <h> <d> : "⊲"  # latex \lhd
+<Multi_key> <l> <h> <e> : "ℓhe"  # latex \ell
+<Multi_key> <l> <h> <f> : "ℓhf"  # latex \ell
+<Multi_key> <l> <h> <g> : "ℓhg"  # latex \ell
+<Multi_key> <l> <h> <h> : "ℓhh"  # latex \ell
+<Multi_key> <l> <h> <i> : "ℓhi"  # latex \ell
+<Multi_key> <l> <h> <j> : "ℓhj"  # latex \ell
+<Multi_key> <l> <h> <k> : "ℓhk"  # latex \ell
+<Multi_key> <l> <h> <l> : "ℓhl"  # latex \ell
+<Multi_key> <l> <h> <m> : "ℓhm"  # latex \ell
+<Multi_key> <l> <h> <n> : "ℓhn"  # latex \ell
+<Multi_key> <l> <h> <o> : "ℓho"  # latex \ell
+<Multi_key> <l> <h> <p> : "ℓhp"  # latex \ell
+<Multi_key> <l> <h> <q> : "ℓhq"  # latex \ell
+<Multi_key> <l> <h> <r> : "ℓhr"  # latex \ell
+<Multi_key> <l> <h> <s> : "ℓhs"  # latex \ell
+<Multi_key> <l> <h> <slash> : "ℓh/"  # latex \ell
+<Multi_key> <l> <h> <space> : "ℓh "  # latex \ell
+<Multi_key> <l> <h> <t> : "ℓht"  # latex \ell
+<Multi_key> <l> <h> <u> : "ℓhu"  # latex \ell
+<Multi_key> <l> <h> <underscore> : "ℓh_"  # latex \ell
+<Multi_key> <l> <h> <v> : "ℓhv"  # latex \ell
+<Multi_key> <l> <h> <w> : "ℓhw"  # latex \ell
+<Multi_key> <l> <h> <x> : "ℓhx"  # latex \ell
+<Multi_key> <l> <h> <y> : "ℓhy"  # latex \ell
+<Multi_key> <l> <h> <z> : "ℓhz"  # latex \ell
+<Multi_key> <l> <i> : "ℓi"  # latex \ell
+<Multi_key> <l> <j> : "ℓj"  # latex \ell
+<Multi_key> <l> <k> : "ℓk"  # latex \ell
+<Multi_key> <l> <l> : "ℓl"  # latex \ell
+<Multi_key> <l> <m> : "ℓm"  # latex \ell
+<Multi_key> <l> <n> : "ℓn"  # latex \ell
+<Multi_key> <l> <o> : "ℓo"  # latex \ell
+<Multi_key> <l> <o> <0> : "ℓo0"  # latex \ell
+<Multi_key> <l> <o> <1> : "ℓo1"  # latex \ell
+<Multi_key> <l> <o> <2> : "ℓo2"  # latex \ell
+<Multi_key> <l> <o> <3> : "ℓo3"  # latex \ell
+<Multi_key> <l> <o> <4> : "ℓo4"  # latex \ell
+<Multi_key> <l> <o> <5> : "ℓo5"  # latex \ell
+<Multi_key> <l> <o> <6> : "ℓo6"  # latex \ell
+<Multi_key> <l> <o> <7> : "ℓo7"  # latex \ell
+<Multi_key> <l> <o> <8> : "ℓo8"  # latex \ell
+<Multi_key> <l> <o> <9> : "ℓo9"  # latex \ell
+<Multi_key> <l> <o> <A> : "ℓoA"  # latex \ell
+<Multi_key> <l> <o> <B> : "ℓoB"  # latex \ell
+<Multi_key> <l> <o> <C> : "ℓoC"  # latex \ell
+<Multi_key> <l> <o> <D> : "ℓoD"  # latex \ell
+<Multi_key> <l> <o> <E> : "ℓoE"  # latex \ell
+<Multi_key> <l> <o> <F> : "ℓoF"  # latex \ell
+<Multi_key> <l> <o> <G> : "ℓoG"  # latex \ell
+<Multi_key> <l> <o> <H> : "ℓoH"  # latex \ell
+<Multi_key> <l> <o> <I> : "ℓoI"  # latex \ell
+<Multi_key> <l> <o> <J> : "ℓoJ"  # latex \ell
+<Multi_key> <l> <o> <K> : "ℓoK"  # latex \ell
+<Multi_key> <l> <o> <L> : "ℓoL"  # latex \ell
+<Multi_key> <l> <o> <M> : "ℓoM"  # latex \ell
+<Multi_key> <l> <o> <N> : "ℓoN"  # latex \ell
+<Multi_key> <l> <o> <O> : "ℓoO"  # latex \ell
+<Multi_key> <l> <o> <P> : "ℓoP"  # latex \ell
+<Multi_key> <l> <o> <Q> : "ℓoQ"  # latex \ell
+<Multi_key> <l> <o> <R> : "ℓoR"  # latex \ell
+<Multi_key> <l> <o> <S> : "ℓoS"  # latex \ell
+<Multi_key> <l> <o> <T> : "ℓoT"  # latex \ell
+<Multi_key> <l> <o> <U> : "ℓoU"  # latex \ell
+<Multi_key> <l> <o> <V> : "ℓoV"  # latex \ell
+<Multi_key> <l> <o> <W> : "ℓoW"  # latex \ell
+<Multi_key> <l> <o> <X> : "ℓoX"  # latex \ell
+<Multi_key> <l> <o> <Y> : "ℓoY"  # latex \ell
+<Multi_key> <l> <o> <Z> : "ℓoZ"  # latex \ell
+<Multi_key> <l> <o> <a> : "ℓoa"  # latex \ell
+<Multi_key> <l> <o> <b> : "ℓob"  # latex \ell
+<Multi_key> <l> <o> <backslash> : "ℓo\"#"  # latex \ell
+<Multi_key> <l> <o> <c> : "ℓoc"  # latex \ell
+<Multi_key> <l> <o> <d> : "ℓod"  # latex \ell
+<Multi_key> <l> <o> <e> : "ℓoe"  # latex \ell
+<Multi_key> <l> <o> <f> : "ℓof"  # latex \ell
+<Multi_key> <l> <o> <g> : "ℓog"  # latex \ell
+<Multi_key> <l> <o> <h> : "ℓoh"  # latex \ell
+<Multi_key> <l> <o> <i> : "ℓoi"  # latex \ell
+<Multi_key> <l> <o> <j> : "ℓoj"  # latex \ell
+<Multi_key> <l> <o> <k> : "ℓok"  # latex \ell
+<Multi_key> <l> <o> <l> : "ℓol"  # latex \ell
+<Multi_key> <l> <o> <m> : "ℓom"  # latex \ell
+<Multi_key> <l> <o> <n> : "ℓon"  # latex \ell
+<Multi_key> <l> <o> <o> : "ℓoo"  # latex \ell
+<Multi_key> <l> <o> <p> : "ℓop"  # latex \ell
+<Multi_key> <l> <o> <q> : "ℓoq"  # latex \ell
+<Multi_key> <l> <o> <r> : "ℓor"  # latex \ell
+<Multi_key> <l> <o> <s> : "ℓos"  # latex \ell
+<Multi_key> <l> <o> <slash> : "ℓo/"  # latex \ell
+<Multi_key> <l> <o> <space> : "ℓo "  # latex \ell
+<Multi_key> <l> <o> <t> : "ℓot"  # latex \ell
+<Multi_key> <l> <o> <u> : "ℓou"  # latex \ell
+<Multi_key> <l> <o> <underscore> : "ℓo_"  # latex \ell
+<Multi_key> <l> <o> <v> : "ℓov"  # latex \ell
+<Multi_key> <l> <o> <w> : "ℓow"  # latex \ell
+<Multi_key> <l> <o> <x> : "ℓox"  # latex \ell
+<Multi_key> <l> <o> <y> : "ℓoy"  # latex \ell
+<Multi_key> <l> <o> <z> : "ℓoz"  # latex \ell
+<Multi_key> <l> <o> <z> <0> : "ℓoz0"  # latex \ell
+<Multi_key> <l> <o> <z> <1> : "ℓoz1"  # latex \ell
+<Multi_key> <l> <o> <z> <2> : "ℓoz2"  # latex \ell
+<Multi_key> <l> <o> <z> <3> : "ℓoz3"  # latex \ell
+<Multi_key> <l> <o> <z> <4> : "ℓoz4"  # latex \ell
+<Multi_key> <l> <o> <z> <5> : "ℓoz5"  # latex \ell
+<Multi_key> <l> <o> <z> <6> : "ℓoz6"  # latex \ell
+<Multi_key> <l> <o> <z> <7> : "ℓoz7"  # latex \ell
+<Multi_key> <l> <o> <z> <8> : "ℓoz8"  # latex \ell
+<Multi_key> <l> <o> <z> <9> : "ℓoz9"  # latex \ell
+<Multi_key> <l> <o> <z> <A> : "ℓozA"  # latex \ell
+<Multi_key> <l> <o> <z> <B> : "ℓozB"  # latex \ell
+<Multi_key> <l> <o> <z> <C> : "ℓozC"  # latex \ell
+<Multi_key> <l> <o> <z> <D> : "ℓozD"  # latex \ell
+<Multi_key> <l> <o> <z> <E> : "ℓozE"  # latex \ell
+<Multi_key> <l> <o> <z> <F> : "ℓozF"  # latex \ell
+<Multi_key> <l> <o> <z> <G> : "ℓozG"  # latex \ell
+<Multi_key> <l> <o> <z> <H> : "ℓozH"  # latex \ell
+<Multi_key> <l> <o> <z> <I> : "ℓozI"  # latex \ell
+<Multi_key> <l> <o> <z> <J> : "ℓozJ"  # latex \ell
+<Multi_key> <l> <o> <z> <K> : "ℓozK"  # latex \ell
+<Multi_key> <l> <o> <z> <L> : "ℓozL"  # latex \ell
+<Multi_key> <l> <o> <z> <M> : "ℓozM"  # latex \ell
+<Multi_key> <l> <o> <z> <N> : "ℓozN"  # latex \ell
+<Multi_key> <l> <o> <z> <O> : "ℓozO"  # latex \ell
+<Multi_key> <l> <o> <z> <P> : "ℓozP"  # latex \ell
+<Multi_key> <l> <o> <z> <Q> : "ℓozQ"  # latex \ell
+<Multi_key> <l> <o> <z> <R> : "ℓozR"  # latex \ell
+<Multi_key> <l> <o> <z> <S> : "ℓozS"  # latex \ell
+<Multi_key> <l> <o> <z> <T> : "ℓozT"  # latex \ell
+<Multi_key> <l> <o> <z> <U> : "ℓozU"  # latex \ell
+<Multi_key> <l> <o> <z> <V> : "ℓozV"  # latex \ell
+<Multi_key> <l> <o> <z> <W> : "ℓozW"  # latex \ell
+<Multi_key> <l> <o> <z> <X> : "ℓozX"  # latex \ell
+<Multi_key> <l> <o> <z> <Y> : "ℓozY"  # latex \ell
+<Multi_key> <l> <o> <z> <Z> : "ℓozZ"  # latex \ell
+<Multi_key> <l> <o> <z> <a> : "ℓoza"  # latex \ell
+<Multi_key> <l> <o> <z> <b> : "ℓozb"  # latex \ell
+<Multi_key> <l> <o> <z> <backslash> : "ℓoz\"#"  # latex \ell
+<Multi_key> <l> <o> <z> <c> : "ℓozc"  # latex \ell
+<Multi_key> <l> <o> <z> <d> : "ℓozd"  # latex \ell
+<Multi_key> <l> <o> <z> <e> : "ℓoze"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <0> : "ℓoze0"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <1> : "ℓoze1"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <2> : "ℓoze2"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <3> : "ℓoze3"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <4> : "ℓoze4"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <5> : "ℓoze5"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <6> : "ℓoze6"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <7> : "ℓoze7"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <8> : "ℓoze8"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <9> : "ℓoze9"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <A> : "ℓozeA"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <B> : "ℓozeB"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <C> : "ℓozeC"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <D> : "ℓozeD"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <E> : "ℓozeE"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <F> : "ℓozeF"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <G> : "ℓozeG"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <H> : "ℓozeH"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <I> : "ℓozeI"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <J> : "ℓozeJ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <K> : "ℓozeK"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <L> : "ℓozeL"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <M> : "ℓozeM"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <N> : "ℓozeN"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <O> : "ℓozeO"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <P> : "ℓozeP"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <Q> : "ℓozeQ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <R> : "ℓozeR"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <S> : "ℓozeS"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <T> : "ℓozeT"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <U> : "ℓozeU"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <V> : "ℓozeV"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <W> : "ℓozeW"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <X> : "ℓozeX"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <Y> : "ℓozeY"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <Z> : "ℓozeZ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <a> : "ℓozea"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <b> : "ℓozeb"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <backslash> : "ℓoze\"#"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <c> : "ℓozec"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <d> : "ℓozed"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <e> : "ℓozee"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <f> : "ℓozef"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <g> : "ℓozeg"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <h> : "ℓozeh"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <i> : "ℓozei"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <j> : "ℓozej"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <k> : "ℓozek"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <l> : "ℓozel"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <m> : "ℓozem"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> : "ℓozen"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <0> : "ℓozen0"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <1> : "ℓozen1"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <2> : "ℓozen2"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <3> : "ℓozen3"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <4> : "ℓozen4"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <5> : "ℓozen5"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <6> : "ℓozen6"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <7> : "ℓozen7"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <8> : "ℓozen8"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <9> : "ℓozen9"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <A> : "ℓozenA"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <B> : "ℓozenB"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <C> : "ℓozenC"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <D> : "ℓozenD"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <E> : "ℓozenE"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <F> : "ℓozenF"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <G> : "ℓozenG"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <H> : "ℓozenH"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <I> : "ℓozenI"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <J> : "ℓozenJ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <K> : "ℓozenK"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <L> : "ℓozenL"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <M> : "ℓozenM"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <N> : "ℓozenN"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <O> : "ℓozenO"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <P> : "ℓozenP"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <Q> : "ℓozenQ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <R> : "ℓozenR"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <S> : "ℓozenS"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <T> : "ℓozenT"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <U> : "ℓozenU"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <V> : "ℓozenV"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <W> : "ℓozenW"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <X> : "ℓozenX"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <Y> : "ℓozenY"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <Z> : "ℓozenZ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <a> : "ℓozena"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <b> : "ℓozenb"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <backslash> : "ℓozen\"#"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <c> : "ℓozenc"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <d> : "ℓozend"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <e> : "ℓozene"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <f> : "ℓozenf"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> : "ℓozeng"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <0> : "ℓozeng0"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <1> : "ℓozeng1"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <2> : "ℓozeng2"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <3> : "ℓozeng3"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <4> : "ℓozeng4"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <5> : "ℓozeng5"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <6> : "ℓozeng6"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <7> : "ℓozeng7"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <8> : "ℓozeng8"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <9> : "ℓozeng9"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <A> : "ℓozengA"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <B> : "ℓozengB"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <C> : "ℓozengC"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <D> : "ℓozengD"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <E> : "ℓozengE"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <F> : "ℓozengF"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <G> : "ℓozengG"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <H> : "ℓozengH"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <I> : "ℓozengI"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <J> : "ℓozengJ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <K> : "ℓozengK"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <L> : "ℓozengL"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <M> : "ℓozengM"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <N> : "ℓozengN"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <O> : "ℓozengO"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <P> : "ℓozengP"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <Q> : "ℓozengQ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <R> : "ℓozengR"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <S> : "ℓozengS"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <T> : "ℓozengT"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <U> : "ℓozengU"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <V> : "ℓozengV"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <W> : "ℓozengW"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <X> : "ℓozengX"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <Y> : "ℓozengY"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <Z> : "ℓozengZ"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <a> : "ℓozenga"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <b> : "ℓozengb"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <backslash> : "ℓozeng\"#"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <c> : "ℓozengc"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <d> : "ℓozengd"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <e> : "◊"  # latex \lozenge
+<Multi_key> <l> <o> <z> <e> <n> <g> <f> : "ℓozengf"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <g> : "ℓozengg"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <h> : "ℓozengh"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <i> : "ℓozengi"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <j> : "ℓozengj"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <k> : "ℓozengk"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <l> : "ℓozengl"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <m> : "ℓozengm"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <n> : "ℓozengn"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <o> : "ℓozengo"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <p> : "ℓozengp"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <q> : "ℓozengq"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <r> : "ℓozengr"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <s> : "ℓozengs"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <slash> : "ℓozeng/"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <space> : "ℓozeng "  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <t> : "ℓozengt"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <u> : "ℓozengu"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <underscore> : "ℓozeng_"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <v> : "ℓozengv"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <w> : "ℓozengw"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <x> : "ℓozengx"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <y> : "ℓozengy"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <g> <z> : "ℓozengz"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <h> : "ℓozenh"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <i> : "ℓozeni"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <j> : "ℓozenj"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <k> : "ℓozenk"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <l> : "ℓozenl"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <m> : "ℓozenm"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <n> : "ℓozenn"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <o> : "ℓozeno"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <p> : "ℓozenp"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <q> : "ℓozenq"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <r> : "ℓozenr"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <s> : "ℓozens"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <slash> : "ℓozen/"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <space> : "ℓozen "  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <t> : "ℓozent"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <u> : "ℓozenu"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <underscore> : "ℓozen_"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <v> : "ℓozenv"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <w> : "ℓozenw"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <x> : "ℓozenx"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <y> : "ℓozeny"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <n> <z> : "ℓozenz"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <o> : "ℓozeo"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <p> : "ℓozep"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <q> : "ℓozeq"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <r> : "ℓozer"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <s> : "ℓozes"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <slash> : "ℓoze/"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <space> : "ℓoze "  # latex \ell
+<Multi_key> <l> <o> <z> <e> <t> : "ℓozet"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <u> : "ℓozeu"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <underscore> : "ℓoze_"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <v> : "ℓozev"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <w> : "ℓozew"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <x> : "ℓozex"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <y> : "ℓozey"  # latex \ell
+<Multi_key> <l> <o> <z> <e> <z> : "ℓozez"  # latex \ell
+<Multi_key> <l> <o> <z> <f> : "ℓozf"  # latex \ell
+<Multi_key> <l> <o> <z> <g> : "ℓozg"  # latex \ell
+<Multi_key> <l> <o> <z> <h> : "ℓozh"  # latex \ell
+<Multi_key> <l> <o> <z> <i> : "ℓozi"  # latex \ell
+<Multi_key> <l> <o> <z> <j> : "ℓozj"  # latex \ell
+<Multi_key> <l> <o> <z> <k> : "ℓozk"  # latex \ell
+<Multi_key> <l> <o> <z> <l> : "ℓozl"  # latex \ell
+<Multi_key> <l> <o> <z> <m> : "ℓozm"  # latex \ell
+<Multi_key> <l> <o> <z> <n> : "ℓozn"  # latex \ell
+<Multi_key> <l> <o> <z> <o> : "ℓozo"  # latex \ell
+<Multi_key> <l> <o> <z> <p> : "ℓozp"  # latex \ell
+<Multi_key> <l> <o> <z> <q> : "ℓozq"  # latex \ell
+<Multi_key> <l> <o> <z> <r> : "ℓozr"  # latex \ell
+<Multi_key> <l> <o> <z> <s> : "ℓozs"  # latex \ell
+<Multi_key> <l> <o> <z> <slash> : "ℓoz/"  # latex \ell
+<Multi_key> <l> <o> <z> <space> : "ℓoz "  # latex \ell
+<Multi_key> <l> <o> <z> <t> : "ℓozt"  # latex \ell
+<Multi_key> <l> <o> <z> <u> : "ℓozu"  # latex \ell
+<Multi_key> <l> <o> <z> <underscore> : "ℓoz_"  # latex \ell
+<Multi_key> <l> <o> <z> <v> : "ℓozv"  # latex \ell
+<Multi_key> <l> <o> <z> <w> : "ℓozw"  # latex \ell
+<Multi_key> <l> <o> <z> <x> : "ℓozx"  # latex \ell
+<Multi_key> <l> <o> <z> <y> : "ℓozy"  # latex \ell
+<Multi_key> <l> <o> <z> <z> : "ℓozz"  # latex \ell
+<Multi_key> <l> <p> : "ℓp"  # latex \ell
+<Multi_key> <l> <q> : "ℓq"  # latex \ell
+<Multi_key> <l> <r> : "ℓr"  # latex \ell
+<Multi_key> <l> <s> : "ℓs"  # latex \ell
+<Multi_key> <l> <slash> : "ℓ/"  # latex \ell
+<Multi_key> <l> <space> : "ℓ "  # latex \ell
+<Multi_key> <l> <t> : "ℓt"  # latex \ell
+<Multi_key> <l> <u> : "ℓu"  # latex \ell
+<Multi_key> <l> <underscore> : "ℓ_"  # latex \ell
+<Multi_key> <l> <v> : "ℓv"  # latex \ell
+<Multi_key> <l> <w> : "ℓw"  # latex \ell
+<Multi_key> <l> <x> : "ℓx"  # latex \ell
+<Multi_key> <l> <y> : "ℓy"  # latex \ell
+<Multi_key> <l> <z> : "ℓz"  # latex \ell
+<Multi_key> <m> <a> <p> <s> <t> <o> : "↦"  # latex \mapsto
+<Multi_key> <m> <d> <o> <t> <s> : "⋯"  # latex \cdots
+<Multi_key> <m> <u> <l> <t> <i> <m> <a> <p> : "⊸"  # latex \multimap
+<Multi_key> <m> <u> <s> <i> <c> : "♪"
+<Multi_key> <minus> <d> : "đ"
+<Multi_key> <minus> <equal> : "—"  # em dash
+<Multi_key> <minus> <minus> : "–"  # en dash
+<Multi_key> <minus> <minus> <0> : "–0"  # en dash
+<Multi_key> <minus> <minus> <1> : "–1"  # en dash
+<Multi_key> <minus> <minus> <2> : "–2"  # en dash
+<Multi_key> <minus> <minus> <3> : "–3"  # en dash
+<Multi_key> <minus> <minus> <4> : "–4"  # en dash
+<Multi_key> <minus> <minus> <5> : "–5"  # en dash
+<Multi_key> <minus> <minus> <6> : "–6"  # en dash
+<Multi_key> <minus> <minus> <7> : "–7"  # en dash
+<Multi_key> <minus> <minus> <8> : "–8"  # en dash
+<Multi_key> <minus> <minus> <9> : "–9"  # en dash
+<Multi_key> <minus> <minus> <A> : "–A"  # en dash
+<Multi_key> <minus> <minus> <B> : "–B"  # en dash
+<Multi_key> <minus> <minus> <C> : "–C"  # en dash
+<Multi_key> <minus> <minus> <D> : "–D"  # en dash
+<Multi_key> <minus> <minus> <E> : "–E"  # en dash
+<Multi_key> <minus> <minus> <F> : "–F"  # en dash
+<Multi_key> <minus> <minus> <G> : "–G"  # en dash
+<Multi_key> <minus> <minus> <H> : "–H"  # en dash
+<Multi_key> <minus> <minus> <I> : "–I"  # en dash
+<Multi_key> <minus> <minus> <J> : "–J"  # en dash
+<Multi_key> <minus> <minus> <K> : "–K"  # en dash
+<Multi_key> <minus> <minus> <L> : "–L"  # en dash
+<Multi_key> <minus> <minus> <M> : "–M"  # en dash
+<Multi_key> <minus> <minus> <N> : "–N"  # en dash
+<Multi_key> <minus> <minus> <O> : "–O"  # en dash
+<Multi_key> <minus> <minus> <P> : "–P"  # en dash
+<Multi_key> <minus> <minus> <Q> : "–Q"  # en dash
+<Multi_key> <minus> <minus> <R> : "–R"  # en dash
+<Multi_key> <minus> <minus> <S> : "–S"  # en dash
+<Multi_key> <minus> <minus> <T> : "–T"  # en dash
+<Multi_key> <minus> <minus> <U> : "–U"  # en dash
+<Multi_key> <minus> <minus> <V> : "–V"  # en dash
+<Multi_key> <minus> <minus> <W> : "–W"  # en dash
+<Multi_key> <minus> <minus> <X> : "–X"  # en dash
+<Multi_key> <minus> <minus> <Y> : "–Y"  # en dash
+<Multi_key> <minus> <minus> <Z> : "–Z"  # en dash
+<Multi_key> <minus> <minus> <a> : "–a"  # en dash
+<Multi_key> <minus> <minus> <b> : "–b"  # en dash
+<Multi_key> <minus> <minus> <backslash> : "–\"#"  # en dash
+<Multi_key> <minus> <minus> <c> : "–c"  # en dash
+<Multi_key> <minus> <minus> <d> : "–d"  # en dash
+<Multi_key> <minus> <minus> <e> : "–e"  # en dash
+<Multi_key> <minus> <minus> <f> : "–f"  # en dash
+<Multi_key> <minus> <minus> <g> : "–g"  # en dash
+<Multi_key> <minus> <minus> <h> : "–h"  # en dash
+<Multi_key> <minus> <minus> <i> : "–i"  # en dash
+<Multi_key> <minus> <minus> <j> : "–j"  # en dash
+<Multi_key> <minus> <minus> <k> : "–k"  # en dash
+<Multi_key> <minus> <minus> <l> : "–l"  # en dash
+<Multi_key> <minus> <minus> <m> : "–m"  # en dash
+<Multi_key> <minus> <minus> <n> : "–n"  # en dash
+<Multi_key> <minus> <minus> <o> : "⊸"  # latex \multimap
+<Multi_key> <minus> <minus> <p> : "–p"  # en dash
+<Multi_key> <minus> <minus> <q> : "–q"  # en dash
+<Multi_key> <minus> <minus> <r> : "–r"  # en dash
+<Multi_key> <minus> <minus> <s> : "–s"  # en dash
+<Multi_key> <minus> <minus> <slash> : "–/"  # en dash
+<Multi_key> <minus> <minus> <space> : "– "  # en dash
+<Multi_key> <minus> <minus> <t> : "–t"  # en dash
+<Multi_key> <minus> <minus> <u> : "–u"  # en dash
+<Multi_key> <minus> <minus> <underscore> : "–_"  # en dash
+<Multi_key> <minus> <minus> <v> : "–v"  # en dash
+<Multi_key> <minus> <minus> <w> : "–w"  # en dash
+<Multi_key> <minus> <minus> <x> : "–x"  # en dash
+<Multi_key> <minus> <minus> <y> : "–y"  # en dash
+<Multi_key> <minus> <minus> <z> : "–z"  # en dash
+<Multi_key> <n> <e> <q> : "≠"  # latex \ne
+<Multi_key> <n> <e> <q> <0> : "≠0"  # latex \ne
+<Multi_key> <n> <e> <q> <1> : "≠1"  # latex \ne
+<Multi_key> <n> <e> <q> <2> : "≠2"  # latex \ne
+<Multi_key> <n> <e> <q> <3> : "≠3"  # latex \ne
+<Multi_key> <n> <e> <q> <4> : "≠4"  # latex \ne
+<Multi_key> <n> <e> <q> <5> : "≠5"  # latex \ne
+<Multi_key> <n> <e> <q> <6> : "≠6"  # latex \ne
+<Multi_key> <n> <e> <q> <7> : "≠7"  # latex \ne
+<Multi_key> <n> <e> <q> <8> : "≠8"  # latex \ne
+<Multi_key> <n> <e> <q> <9> : "≠9"  # latex \ne
+<Multi_key> <n> <e> <q> <A> : "≠A"  # latex \ne
+<Multi_key> <n> <e> <q> <B> : "≠B"  # latex \ne
+<Multi_key> <n> <e> <q> <C> : "≠C"  # latex \ne
+<Multi_key> <n> <e> <q> <D> : "≠D"  # latex \ne
+<Multi_key> <n> <e> <q> <E> : "≠E"  # latex \ne
+<Multi_key> <n> <e> <q> <F> : "≠F"  # latex \ne
+<Multi_key> <n> <e> <q> <G> : "≠G"  # latex \ne
+<Multi_key> <n> <e> <q> <H> : "≠H"  # latex \ne
+<Multi_key> <n> <e> <q> <I> : "≠I"  # latex \ne
+<Multi_key> <n> <e> <q> <J> : "≠J"  # latex \ne
+<Multi_key> <n> <e> <q> <K> : "≠K"  # latex \ne
+<Multi_key> <n> <e> <q> <L> : "≠L"  # latex \ne
+<Multi_key> <n> <e> <q> <M> : "≠M"  # latex \ne
+<Multi_key> <n> <e> <q> <N> : "≠N"  # latex \ne
+<Multi_key> <n> <e> <q> <O> : "≠O"  # latex \ne
+<Multi_key> <n> <e> <q> <P> : "≠P"  # latex \ne
+<Multi_key> <n> <e> <q> <Q> : "≠Q"  # latex \ne
+<Multi_key> <n> <e> <q> <R> : "≠R"  # latex \ne
+<Multi_key> <n> <e> <q> <S> : "≠S"  # latex \ne
+<Multi_key> <n> <e> <q> <T> : "≠T"  # latex \ne
+<Multi_key> <n> <e> <q> <U> : "≠U"  # latex \ne
+<Multi_key> <n> <e> <q> <V> : "≠V"  # latex \ne
+<Multi_key> <n> <e> <q> <W> : "≠W"  # latex \ne
+<Multi_key> <n> <e> <q> <X> : "≠X"  # latex \ne
+<Multi_key> <n> <e> <q> <Y> : "≠Y"  # latex \ne
+<Multi_key> <n> <e> <q> <Z> : "≠Z"  # latex \ne
+<Multi_key> <n> <e> <q> <a> : "≠a"  # latex \ne
+<Multi_key> <n> <e> <q> <b> : "≠b"  # latex \ne
+<Multi_key> <n> <e> <q> <backslash> : "≠\"#"  # latex \ne
+<Multi_key> <n> <e> <q> <c> : "≠c"  # latex \ne
+<Multi_key> <n> <e> <q> <d> : "≠d"  # latex \ne
+<Multi_key> <n> <e> <q> <e> : "≠e"  # latex \ne
+<Multi_key> <n> <e> <q> <f> : "≠f"  # latex \ne
+<Multi_key> <n> <e> <q> <g> : "≠g"  # latex \ne
+<Multi_key> <n> <e> <q> <h> : "≠h"  # latex \ne
+<Multi_key> <n> <e> <q> <i> : "≠i"  # latex \ne
+<Multi_key> <n> <e> <q> <j> : "≠j"  # latex \ne
+<Multi_key> <n> <e> <q> <k> : "≠k"  # latex \ne
+<Multi_key> <n> <e> <q> <l> : "≠l"  # latex \ne
+<Multi_key> <n> <e> <q> <m> : "≠m"  # latex \ne
+<Multi_key> <n> <e> <q> <n> : "≠n"  # latex \ne
+<Multi_key> <n> <e> <q> <o> : "≠o"  # latex \ne
+<Multi_key> <n> <e> <q> <p> : "≠p"  # latex \ne
+<Multi_key> <n> <e> <q> <q> : "≠q"  # latex \ne
+<Multi_key> <n> <e> <q> <r> : "≠r"  # latex \ne
+<Multi_key> <n> <e> <q> <s> : "≠s"  # latex \ne
+<Multi_key> <n> <e> <q> <slash> : "≠/"  # latex \ne
+<Multi_key> <n> <e> <q> <space> : "≠ "  # latex \ne
+<Multi_key> <n> <e> <q> <t> : "≠t"  # latex \ne
+<Multi_key> <n> <e> <q> <u> : "≠u"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <0> : "≠u0"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <1> : "≠u1"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <2> : "≠u2"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <3> : "≠u3"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <4> : "≠u4"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <5> : "≠u5"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <6> : "≠u6"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <7> : "≠u7"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <8> : "≠u8"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <9> : "≠u9"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <A> : "≠uA"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <B> : "≠uB"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <C> : "≠uC"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <D> : "≠uD"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <E> : "≠uE"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <F> : "≠uF"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <G> : "≠uG"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <H> : "≠uH"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <I> : "≠uI"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <J> : "≠uJ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <K> : "≠uK"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <L> : "≠uL"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <M> : "≠uM"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <N> : "≠uN"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <O> : "≠uO"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <P> : "≠uP"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <Q> : "≠uQ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <R> : "≠uR"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <S> : "≠uS"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <T> : "≠uT"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <U> : "≠uU"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <V> : "≠uV"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <W> : "≠uW"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <X> : "≠uX"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <Y> : "≠uY"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <Z> : "≠uZ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <a> : "≠ua"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <b> : "≠ub"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <backslash> : "≠u\"#"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <c> : "≠uc"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <d> : "≠ud"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <e> : "≠ue"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <f> : "≠uf"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <g> : "≠ug"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <h> : "≠uh"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> : "≠ui"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <0> : "≠ui0"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <1> : "≠ui1"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <2> : "≠ui2"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <3> : "≠ui3"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <4> : "≠ui4"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <5> : "≠ui5"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <6> : "≠ui6"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <7> : "≠ui7"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <8> : "≠ui8"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <9> : "≠ui9"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <A> : "≠uiA"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <B> : "≠uiB"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <C> : "≠uiC"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <D> : "≠uiD"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <E> : "≠uiE"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <F> : "≠uiF"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <G> : "≠uiG"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <H> : "≠uiH"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <I> : "≠uiI"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <J> : "≠uiJ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <K> : "≠uiK"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <L> : "≠uiL"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <M> : "≠uiM"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <N> : "≠uiN"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <O> : "≠uiO"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <P> : "≠uiP"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <Q> : "≠uiQ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <R> : "≠uiR"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <S> : "≠uiS"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <T> : "≠uiT"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <U> : "≠uiU"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <V> : "≠uiV"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <W> : "≠uiW"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <X> : "≠uiX"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <Y> : "≠uiY"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <Z> : "≠uiZ"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <a> : "≠uia"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <b> : "≠uib"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <backslash> : "≠ui\"#"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <c> : "≠uic"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <d> : "≠uid"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <e> : "≠uie"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <f> : "≠uif"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <g> : "≠uig"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <h> : "≠uih"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <i> : "≠uii"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <j> : "≠uij"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <k> : "≠uik"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <l> : "≠uil"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <m> : "≠uim"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <n> : "≠uin"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <o> : "≠uio"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <p> : "≠uip"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <q> : "≠uiq"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <r> : "≠uir"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <s> : "≠uis"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <slash> : "≠ui/"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <space> : "≠ui "  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <t> : "≠uit"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <u> : "≠uiu"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <underscore> : "≠ui_"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <v> : "≢"  # latex \not\equiv
+<Multi_key> <n> <e> <q> <u> <i> <w> : "≠uiw"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <x> : "≠uix"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <y> : "≠uiy"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <i> <z> : "≠uiz"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <j> : "≠uj"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <k> : "≠uk"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <l> : "≠ul"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <m> : "≠um"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <n> : "≠un"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <o> : "≠uo"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <p> : "≠up"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <q> : "≠uq"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <r> : "≠ur"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <s> : "≠us"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <slash> : "≠u/"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <space> : "≠u "  # latex \ne
+<Multi_key> <n> <e> <q> <u> <t> : "≠ut"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <u> : "≠uu"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <underscore> : "≠u_"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <v> : "≠uv"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <w> : "≠uw"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <x> : "≠ux"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <y> : "≠uy"  # latex \ne
+<Multi_key> <n> <e> <q> <u> <z> : "≠uz"  # latex \ne
+<Multi_key> <n> <e> <q> <underscore> : "≠_"  # latex \ne
+<Multi_key> <n> <e> <q> <v> : "≠v"  # latex \ne
+<Multi_key> <n> <e> <q> <w> : "≠w"  # latex \ne
+<Multi_key> <n> <e> <q> <x> : "≠x"  # latex \ne
+<Multi_key> <n> <e> <q> <y> : "≠y"  # latex \ne
+<Multi_key> <n> <e> <q> <z> : "≠z"  # latex \ne
+<Multi_key> <n> <f> <o> <r> <c> <e> <s> : "⊮"  # latex \nVdash?
+<Multi_key> <n> <i> : "∋"  # latex \ni
+<Multi_key> <n> <o> <i> <n> : "∉"  #latex \notin
+<Multi_key> <n> <o> <n> <i> : "∌"  #latex \notin
+<Multi_key> <n> <o> <t> : "¬"  # latex \not
+<Multi_key> <n> <p> <r> <o> <v> <e> <s> : "⊬"  # latex \nvdash
+<Multi_key> <o> <plus> : "⊕"  # latex \oplus
+<Multi_key> <o> <t> <o> : "↬"  # latex ?
+<Multi_key> <o> <x> : "⊗"  # latex \otimes
+<Multi_key> <p> <a> <r> : "∂"  # latex \partial
+<Multi_key> <p> <e> <r> <p> : "⊥"  # latex \perp
+<Multi_key> <p> <m> : "±"  # latex \pm
+<Multi_key> <p> <r> <e> <c> : "≺"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <0> : "≺0"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <1> : "≺1"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <2> : "≺2"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <3> : "≺3"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <4> : "≺4"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <5> : "≺5"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <6> : "≺6"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <7> : "≺7"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <8> : "≺8"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <9> : "≺9"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <A> : "≺A"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <B> : "≺B"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <C> : "≺C"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <D> : "≺D"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <E> : "≺E"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <F> : "≺F"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <G> : "≺G"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <H> : "≺H"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <I> : "≺I"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <J> : "≺J"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <K> : "≺K"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <L> : "≺L"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <M> : "≺M"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <N> : "≺N"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <O> : "≺O"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <P> : "≺P"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <Q> : "≺Q"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <R> : "≺R"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <S> : "≺S"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <T> : "≺T"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <U> : "≺U"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <V> : "≺V"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <W> : "≺W"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <X> : "≺X"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <Y> : "≺Y"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <Z> : "≺Z"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <a> : "≺a"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <b> : "≺b"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <backslash> : "≺\"#"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <c> : "≺c"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <d> : "≺d"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> : "≺e"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <0> : "≺e0"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <1> : "≺e1"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <2> : "≺e2"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <3> : "≺e3"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <4> : "≺e4"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <5> : "≺e5"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <6> : "≺e6"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <7> : "≺e7"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <8> : "≺e8"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <9> : "≺e9"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <A> : "≺eA"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <B> : "≺eB"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <C> : "≺eC"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <D> : "≺eD"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <E> : "≺eE"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <F> : "≺eF"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <G> : "≺eG"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <H> : "≺eH"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <I> : "≺eI"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <J> : "≺eJ"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <K> : "≺eK"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <L> : "≺eL"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <M> : "≺eM"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <N> : "≺eN"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <O> : "≺eO"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <P> : "≺eP"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <Q> : "≺eQ"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <R> : "≺eR"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <S> : "≺eS"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <T> : "≺eT"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <U> : "≺eU"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <V> : "≺eV"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <W> : "≺eW"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <X> : "≺eX"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <Y> : "≺eY"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <Z> : "≺eZ"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <a> : "≺ea"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <b> : "≺eb"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <backslash> : "≺e\"#"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <c> : "≺ec"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <d> : "≺ed"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <e> : "≺ee"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <f> : "≺ef"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <g> : "≺eg"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <h> : "≺eh"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <i> : "≺ei"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <j> : "≺ej"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <k> : "≺ek"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <l> : "≺el"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <m> : "≺em"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <n> : "≺en"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <o> : "≺eo"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <p> : "≺ep"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <q> : "⪯"  # latex \preceq
+<Multi_key> <p> <r> <e> <c> <e> <r> : "≺er"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <s> : "≺es"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <slash> : "≺e/"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <space> : "≺e "  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <t> : "≺et"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <u> : "≺eu"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <underscore> : "≺e_"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <v> : "≺ev"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <w> : "≺ew"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <x> : "≺ex"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <y> : "≺ey"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <e> <z> : "≺ez"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <f> : "≺f"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <g> : "≺g"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <h> : "≺h"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <i> : "≺i"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <j> : "≺j"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <k> : "≺k"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <l> : "≺l"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <m> : "≺m"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <n> : "≺n"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <o> : "≺o"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <p> : "≺p"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <q> : "≺q"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <r> : "≺r"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <s> : "≺s"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <slash> : "≺/"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <space> : "≺ "  # latex \prec
+<Multi_key> <p> <r> <e> <c> <t> : "≺t"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <u> : "≺u"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <underscore> : "≺_"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <v> : "≺v"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <w> : "≺w"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <x> : "≺x"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <y> : "≺y"  # latex \prec
+<Multi_key> <p> <r> <e> <c> <z> : "≺z"  # latex \prec
+<Multi_key> <p> <r> <o> <d> : "∏"  # latex \prod
+<Multi_key> <p> <r> <o> <v> <e> <s> : "⊢"  # latex \vdash
+<Multi_key> <period> <minus> : "⋯"  # latex \cdots
+<Multi_key> <period> <period> : "…"  # latex \ldots
+<Multi_key> <plus> <plus> : "⧺"  # latex ?
+<Multi_key> <q> <e> <d> : "∎"  # latex \qed
+<Multi_key> <quotedbl> <A> : "Ä"
+<Multi_key> <quotedbl> <C> : "Ć"
+<Multi_key> <quotedbl> <O> : "Ö"
+<Multi_key> <quotedbl> <U> : "Ü"
+<Multi_key> <quotedbl> <a> : "ä"
+<Multi_key> <quotedbl> <o> : "ö"
+<Multi_key> <quotedbl> <u> : "ü"
+<Multi_key> <r> <a> <n> <g> <l> <e> : "⟩"  # latex \rangle
+<Multi_key> <r> <h> <d> : "⊳"  # latex \rhd
+<Multi_key> <s> <c> <r> <0> : "𝟎"
+<Multi_key> <s> <c> <r> <1> : "𝟏"
+<Multi_key> <s> <c> <r> <2> : "𝟐"
+<Multi_key> <s> <c> <r> <3> : "𝟑"
+<Multi_key> <s> <c> <r> <4> : "𝟒"
+<Multi_key> <s> <c> <r> <5> : "𝟓"
+<Multi_key> <s> <c> <r> <6> : "𝟔"
+<Multi_key> <s> <c> <r> <7> : "𝟕"
+<Multi_key> <s> <c> <r> <8> : "𝟖"
+<Multi_key> <s> <c> <r> <9> : "𝟗"
+<Multi_key> <s> <c> <r> <A> : "𝓐"
+<Multi_key> <s> <c> <r> <B> : "𝓑"
+<Multi_key> <s> <c> <r> <C> : "𝓒"
+<Multi_key> <s> <c> <r> <D> : "𝓓"
+<Multi_key> <s> <c> <r> <E> : "𝓔"
+<Multi_key> <s> <c> <r> <F> : "𝓕"
+<Multi_key> <s> <c> <r> <G> : "𝓖"
+<Multi_key> <s> <c> <r> <H> : "𝓗"
+<Multi_key> <s> <c> <r> <I> : "𝓘"
+<Multi_key> <s> <c> <r> <J> : "𝓙"
+<Multi_key> <s> <c> <r> <K> : "𝓚"
+<Multi_key> <s> <c> <r> <L> : "𝓛"
+<Multi_key> <s> <c> <r> <M> : "𝓜"
+<Multi_key> <s> <c> <r> <N> : "𝓝"
+<Multi_key> <s> <c> <r> <O> : "𝓞"
+<Multi_key> <s> <c> <r> <P> : "𝓟"
+<Multi_key> <s> <c> <r> <Q> : "𝓠"
+<Multi_key> <s> <c> <r> <R> : "𝓡"
+<Multi_key> <s> <c> <r> <S> : "𝓢"
+<Multi_key> <s> <c> <r> <T> : "𝓣"
+<Multi_key> <s> <c> <r> <U> : "𝓤"
+<Multi_key> <s> <c> <r> <V> : "𝓥"
+<Multi_key> <s> <c> <r> <W> : "𝓦"
+<Multi_key> <s> <c> <r> <X> : "𝓧"
+<Multi_key> <s> <c> <r> <Y> : "𝓨"
+<Multi_key> <s> <c> <r> <Z> : "𝓩"
+<Multi_key> <s> <e> <t> <m> <i> <n> <u> <s> : "⧵"  # latex \setminus
+<Multi_key> <s> <h> <a> <r> <p> : "♯"  # latex ?
+<Multi_key> <s> <h> <r> <u> <g> : " ¯\\_(ツ)_/¯ "
+<Multi_key> <s> <i> <m> <e> <q> : "≃"  # latex \simeq
+<Multi_key> <s> <q> <c> <a> <p> : "⊓"  # latex \sqcap
+<Multi_key> <s> <q> <c> <u> <p> : "⊔"  # latex \sqcup
+<Multi_key> <s> <q> <s> <u> <b> : "⊏"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <0> : "⊏0"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <1> : "⊏1"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <2> : "⊏2"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <3> : "⊏3"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <4> : "⊏4"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <5> : "⊏5"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <6> : "⊏6"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <7> : "⊏7"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <8> : "⊏8"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <9> : "⊏9"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <A> : "⊏A"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <B> : "⊏B"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <C> : "⊏C"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <D> : "⊏D"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <E> : "⊏E"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <F> : "⊏F"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <G> : "⊏G"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <H> : "⊏H"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <I> : "⊏I"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <J> : "⊏J"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <K> : "⊏K"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <L> : "⊏L"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <M> : "⊏M"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <N> : "⊏N"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <O> : "⊏O"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <P> : "⊏P"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <Q> : "⊏Q"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <R> : "⊏R"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <S> : "⊏S"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <T> : "⊏T"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <U> : "⊏U"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <V> : "⊏V"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <W> : "⊏W"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <X> : "⊏X"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <Y> : "⊏Y"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <Z> : "⊏Z"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <a> : "⊏a"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <b> : "⊏b"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <backslash> : "⊏\"#"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <c> : "⊏c"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <d> : "⊏d"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> : "⊏e"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <0> : "⊏e0"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <1> : "⊏e1"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <2> : "⊏e2"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <3> : "⊏e3"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <4> : "⊏e4"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <5> : "⊏e5"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <6> : "⊏e6"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <7> : "⊏e7"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <8> : "⊏e8"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <9> : "⊏e9"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <A> : "⊏eA"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <B> : "⊏eB"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <C> : "⊏eC"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <D> : "⊏eD"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <E> : "⊏eE"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <F> : "⊏eF"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <G> : "⊏eG"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <H> : "⊏eH"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <I> : "⊏eI"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <J> : "⊏eJ"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <K> : "⊏eK"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <L> : "⊏eL"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <M> : "⊏eM"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <N> : "⊏eN"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <O> : "⊏eO"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <P> : "⊏eP"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <Q> : "⊏eQ"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <R> : "⊏eR"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <S> : "⊏eS"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <T> : "⊏eT"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <U> : "⊏eU"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <V> : "⊏eV"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <W> : "⊏eW"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <X> : "⊏eX"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <Y> : "⊏eY"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <Z> : "⊏eZ"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <a> : "⊏ea"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <b> : "⊏eb"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <backslash> : "⊏e\"#"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <c> : "⊏ec"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <d> : "⊏ed"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <e> : "⊏ee"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <f> : "⊏ef"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <g> : "⊏eg"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <h> : "⊏eh"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <i> : "⊏ei"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <j> : "⊏ej"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <k> : "⊏ek"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <l> : "⊏el"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <m> : "⊏em"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <n> : "⊏en"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <o> : "⊏eo"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <p> : "⊏ep"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <q> : "⊑"  # latex \sqsubseteq
+<Multi_key> <s> <q> <s> <u> <b> <e> <r> : "⊏er"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <s> : "⊏es"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <slash> : "⊏e/"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <space> : "⊏e "  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <t> : "⊏et"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <u> : "⊏eu"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <underscore> : "⊏e_"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <v> : "⊏ev"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <w> : "⊏ew"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <x> : "⊏ex"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <y> : "⊏ey"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <e> <z> : "⊏ez"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <f> : "⊏f"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <g> : "⊏g"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <h> : "⊏h"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <i> : "⊏i"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <j> : "⊏j"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <k> : "⊏k"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <l> : "⊏l"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <m> : "⊏m"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <n> : "⊏n"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <o> : "⊏o"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <p> : "⊏p"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <q> : "⊏q"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <r> : "⊏r"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <s> : "⊏s"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <slash> : "⊏/"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <space> : "⊏ "  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <t> : "⊏t"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <u> : "⊏u"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <underscore> : "⊏_"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <v> : "⊏v"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <w> : "⊏w"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <x> : "⊏x"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <y> : "⊏y"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <b> <z> : "⊏z"  # latex \sqsubset
+<Multi_key> <s> <q> <s> <u> <p> : "⊐"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <0> : "⊐0"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <1> : "⊐1"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <2> : "⊐2"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <3> : "⊐3"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <4> : "⊐4"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <5> : "⊐5"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <6> : "⊐6"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <7> : "⊐7"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <8> : "⊐8"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <9> : "⊐9"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <A> : "⊐A"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <B> : "⊐B"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <C> : "⊐C"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <D> : "⊐D"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <E> : "⊐E"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <F> : "⊐F"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <G> : "⊐G"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <H> : "⊐H"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <I> : "⊐I"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <J> : "⊐J"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <K> : "⊐K"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <L> : "⊐L"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <M> : "⊐M"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <N> : "⊐N"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <O> : "⊐O"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <P> : "⊐P"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <Q> : "⊐Q"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <R> : "⊐R"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <S> : "⊐S"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <T> : "⊐T"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <U> : "⊐U"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <V> : "⊐V"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <W> : "⊐W"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <X> : "⊐X"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <Y> : "⊐Y"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <Z> : "⊐Z"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <a> : "⊐a"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <b> : "⊐b"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <backslash> : "⊐\"#"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <c> : "⊐c"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <d> : "⊐d"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> : "⊐e"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <0> : "⊐e0"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <1> : "⊐e1"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <2> : "⊐e2"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <3> : "⊐e3"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <4> : "⊐e4"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <5> : "⊐e5"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <6> : "⊐e6"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <7> : "⊐e7"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <8> : "⊐e8"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <9> : "⊐e9"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <A> : "⊐eA"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <B> : "⊐eB"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <C> : "⊐eC"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <D> : "⊐eD"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <E> : "⊐eE"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <F> : "⊐eF"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <G> : "⊐eG"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <H> : "⊐eH"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <I> : "⊐eI"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <J> : "⊐eJ"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <K> : "⊐eK"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <L> : "⊐eL"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <M> : "⊐eM"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <N> : "⊐eN"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <O> : "⊐eO"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <P> : "⊐eP"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <Q> : "⊐eQ"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <R> : "⊐eR"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <S> : "⊐eS"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <T> : "⊐eT"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <U> : "⊐eU"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <V> : "⊐eV"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <W> : "⊐eW"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <X> : "⊐eX"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <Y> : "⊐eY"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <Z> : "⊐eZ"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <a> : "⊐ea"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <b> : "⊐eb"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <backslash> : "⊐e\"#"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <c> : "⊐ec"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <d> : "⊐ed"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <e> : "⊐ee"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <f> : "⊐ef"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <g> : "⊐eg"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <h> : "⊐eh"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <i> : "⊐ei"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <j> : "⊐ej"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <k> : "⊐ek"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <l> : "⊐el"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <m> : "⊐em"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <n> : "⊐en"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <o> : "⊐eo"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <p> : "⊐ep"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <q> : "⊒"  # latex \sqsupseteq
+<Multi_key> <s> <q> <s> <u> <p> <e> <r> : "⊐er"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <s> : "⊐es"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <slash> : "⊐e/"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <space> : "⊐e "  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <t> : "⊐et"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <u> : "⊐eu"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <underscore> : "⊐e_"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <v> : "⊐ev"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <w> : "⊐ew"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <x> : "⊐ex"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <y> : "⊐ey"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <e> <z> : "⊐ez"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <f> : "⊐f"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <g> : "⊐g"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <h> : "⊐h"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <i> : "⊐i"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <j> : "⊐j"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <k> : "⊐k"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <l> : "⊐l"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <m> : "⊐m"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <n> : "⊐n"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <o> : "⊐o"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <p> : "⊐p"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <q> : "⊐q"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <r> : "⊐r"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <s> : "⊐s"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <slash> : "⊐/"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <space> : "⊐ "  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <t> : "⊐t"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <u> : "⊐u"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <underscore> : "⊐_"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <v> : "⊐v"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <w> : "⊐w"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <x> : "⊐x"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <y> : "⊐y"  # latex \sqsupset
+<Multi_key> <s> <q> <s> <u> <p> <z> : "⊐z"  # latex \sqsupset
+<Multi_key> <s> <t> <a> <r> : "★"  # latex \star
+<Multi_key> <s> <u> <b> : "⊂"  # latex \subset
+<Multi_key> <s> <u> <b> <0> : "⊂0"  # latex \subset
+<Multi_key> <s> <u> <b> <1> : "⊂1"  # latex \subset
+<Multi_key> <s> <u> <b> <2> : "⊂2"  # latex \subset
+<Multi_key> <s> <u> <b> <3> : "⊂3"  # latex \subset
+<Multi_key> <s> <u> <b> <4> : "⊂4"  # latex \subset
+<Multi_key> <s> <u> <b> <5> : "⊂5"  # latex \subset
+<Multi_key> <s> <u> <b> <6> : "⊂6"  # latex \subset
+<Multi_key> <s> <u> <b> <7> : "⊂7"  # latex \subset
+<Multi_key> <s> <u> <b> <8> : "⊂8"  # latex \subset
+<Multi_key> <s> <u> <b> <9> : "⊂9"  # latex \subset
+<Multi_key> <s> <u> <b> <A> : "⊂A"  # latex \subset
+<Multi_key> <s> <u> <b> <B> : "⊂B"  # latex \subset
+<Multi_key> <s> <u> <b> <C> : "⊂C"  # latex \subset
+<Multi_key> <s> <u> <b> <D> : "⊂D"  # latex \subset
+<Multi_key> <s> <u> <b> <E> : "⊂E"  # latex \subset
+<Multi_key> <s> <u> <b> <F> : "⊂F"  # latex \subset
+<Multi_key> <s> <u> <b> <G> : "⊂G"  # latex \subset
+<Multi_key> <s> <u> <b> <H> : "⊂H"  # latex \subset
+<Multi_key> <s> <u> <b> <I> : "⊂I"  # latex \subset
+<Multi_key> <s> <u> <b> <J> : "⊂J"  # latex \subset
+<Multi_key> <s> <u> <b> <K> : "⊂K"  # latex \subset
+<Multi_key> <s> <u> <b> <L> : "⊂L"  # latex \subset
+<Multi_key> <s> <u> <b> <M> : "⊂M"  # latex \subset
+<Multi_key> <s> <u> <b> <N> : "⊂N"  # latex \subset
+<Multi_key> <s> <u> <b> <O> : "⊂O"  # latex \subset
+<Multi_key> <s> <u> <b> <P> : "⊂P"  # latex \subset
+<Multi_key> <s> <u> <b> <Q> : "⊂Q"  # latex \subset
+<Multi_key> <s> <u> <b> <R> : "⊂R"  # latex \subset
+<Multi_key> <s> <u> <b> <S> : "⊂S"  # latex \subset
+<Multi_key> <s> <u> <b> <T> : "⊂T"  # latex \subset
+<Multi_key> <s> <u> <b> <U> : "⊂U"  # latex \subset
+<Multi_key> <s> <u> <b> <V> : "⊂V"  # latex \subset
+<Multi_key> <s> <u> <b> <W> : "⊂W"  # latex \subset
+<Multi_key> <s> <u> <b> <X> : "⊂X"  # latex \subset
+<Multi_key> <s> <u> <b> <Y> : "⊂Y"  # latex \subset
+<Multi_key> <s> <u> <b> <Z> : "⊂Z"  # latex \subset
+<Multi_key> <s> <u> <b> <a> : "⊂a"  # latex \subset
+<Multi_key> <s> <u> <b> <b> : "⊂b"  # latex \subset
+<Multi_key> <s> <u> <b> <backslash> : "⊂\"#"  # latex \subset
+<Multi_key> <s> <u> <b> <c> : "⊂c"  # latex \subset
+<Multi_key> <s> <u> <b> <d> : "⊂d"  # latex \subset
+<Multi_key> <s> <u> <b> <e> : "⊂e"  # latex \subset
+<Multi_key> <s> <u> <b> <f> : "⊂f"  # latex \subset
+<Multi_key> <s> <u> <b> <g> : "⊂g"  # latex \subset
+<Multi_key> <s> <u> <b> <h> : "⊂h"  # latex \subset
+<Multi_key> <s> <u> <b> <i> : "⊂i"  # latex \subset
+<Multi_key> <s> <u> <b> <j> : "⊂j"  # latex \subset
+<Multi_key> <s> <u> <b> <k> : "⊂k"  # latex \subset
+<Multi_key> <s> <u> <b> <l> : "⊂l"  # latex \subset
+<Multi_key> <s> <u> <b> <m> : "⊂m"  # latex \subset
+<Multi_key> <s> <u> <b> <n> : "⊂n"  # latex \subset
+<Multi_key> <s> <u> <b> <o> : "⊂o"  # latex \subset
+<Multi_key> <s> <u> <b> <p> : "⊂p"  # latex \subset
+<Multi_key> <s> <u> <b> <q> : "⊆"  # latex \subseteq
+<Multi_key> <s> <u> <b> <r> : "⊂r"  # latex \subset
+<Multi_key> <s> <u> <b> <s> : "⊂s"  # latex \subset
+<Multi_key> <s> <u> <b> <slash> : "⊂/"  # latex \subset
+<Multi_key> <s> <u> <b> <space> : "⊂ "  # latex \subset
+<Multi_key> <s> <u> <b> <t> : "⊂t"  # latex \subset
+<Multi_key> <s> <u> <b> <u> : "⊂u"  # latex \subset
+<Multi_key> <s> <u> <b> <underscore> : "⊂_"  # latex \subset
+<Multi_key> <s> <u> <b> <v> : "⊂v"  # latex \subset
+<Multi_key> <s> <u> <b> <w> : "⊂w"  # latex \subset
+<Multi_key> <s> <u> <b> <x> : "⊂x"  # latex \subset
+<Multi_key> <s> <u> <b> <y> : "⊂y"  # latex \subset
+<Multi_key> <s> <u> <b> <z> : "⊂z"  # latex \subset
+<Multi_key> <s> <u> <m> : "∑"  # latex \sum
+<Multi_key> <s> <u> <p> : "⊃"  # latex \supset
+<Multi_key> <s> <u> <p> <0> : "⊃0"  # latex \supset
+<Multi_key> <s> <u> <p> <1> : "⊃1"  # latex \supset
+<Multi_key> <s> <u> <p> <2> : "⊃2"  # latex \supset
+<Multi_key> <s> <u> <p> <3> : "⊃3"  # latex \supset
+<Multi_key> <s> <u> <p> <4> : "⊃4"  # latex \supset
+<Multi_key> <s> <u> <p> <5> : "⊃5"  # latex \supset
+<Multi_key> <s> <u> <p> <6> : "⊃6"  # latex \supset
+<Multi_key> <s> <u> <p> <7> : "⊃7"  # latex \supset
+<Multi_key> <s> <u> <p> <8> : "⊃8"  # latex \supset
+<Multi_key> <s> <u> <p> <9> : "⊃9"  # latex \supset
+<Multi_key> <s> <u> <p> <A> : "⊃A"  # latex \supset
+<Multi_key> <s> <u> <p> <B> : "⊃B"  # latex \supset
+<Multi_key> <s> <u> <p> <C> : "⊃C"  # latex \supset
+<Multi_key> <s> <u> <p> <D> : "⊃D"  # latex \supset
+<Multi_key> <s> <u> <p> <E> : "⊃E"  # latex \supset
+<Multi_key> <s> <u> <p> <F> : "⊃F"  # latex \supset
+<Multi_key> <s> <u> <p> <G> : "⊃G"  # latex \supset
+<Multi_key> <s> <u> <p> <H> : "⊃H"  # latex \supset
+<Multi_key> <s> <u> <p> <I> : "⊃I"  # latex \supset
+<Multi_key> <s> <u> <p> <J> : "⊃J"  # latex \supset
+<Multi_key> <s> <u> <p> <K> : "⊃K"  # latex \supset
+<Multi_key> <s> <u> <p> <L> : "⊃L"  # latex \supset
+<Multi_key> <s> <u> <p> <M> : "⊃M"  # latex \supset
+<Multi_key> <s> <u> <p> <N> : "⊃N"  # latex \supset
+<Multi_key> <s> <u> <p> <O> : "⊃O"  # latex \supset
+<Multi_key> <s> <u> <p> <P> : "⊃P"  # latex \supset
+<Multi_key> <s> <u> <p> <Q> : "⊃Q"  # latex \supset
+<Multi_key> <s> <u> <p> <R> : "⊃R"  # latex \supset
+<Multi_key> <s> <u> <p> <S> : "⊃S"  # latex \supset
+<Multi_key> <s> <u> <p> <T> : "⊃T"  # latex \supset
+<Multi_key> <s> <u> <p> <U> : "⊃U"  # latex \supset
+<Multi_key> <s> <u> <p> <V> : "⊃V"  # latex \supset
+<Multi_key> <s> <u> <p> <W> : "⊃W"  # latex \supset
+<Multi_key> <s> <u> <p> <X> : "⊃X"  # latex \supset
+<Multi_key> <s> <u> <p> <Y> : "⊃Y"  # latex \supset
+<Multi_key> <s> <u> <p> <Z> : "⊃Z"  # latex \supset
+<Multi_key> <s> <u> <p> <a> : "⊃a"  # latex \supset
+<Multi_key> <s> <u> <p> <b> : "⊃b"  # latex \supset
+<Multi_key> <s> <u> <p> <backslash> : "⊃\"#"  # latex \supset
+<Multi_key> <s> <u> <p> <c> : "⊃c"  # latex \supset
+<Multi_key> <s> <u> <p> <d> : "⊃d"  # latex \supset
+<Multi_key> <s> <u> <p> <e> : "⊃e"  # latex \supset
+<Multi_key> <s> <u> <p> <f> : "⊃f"  # latex \supset
+<Multi_key> <s> <u> <p> <g> : "⊃g"  # latex \supset
+<Multi_key> <s> <u> <p> <h> : "⊃h"  # latex \supset
+<Multi_key> <s> <u> <p> <i> : "⊃i"  # latex \supset
+<Multi_key> <s> <u> <p> <j> : "⊃j"  # latex \supset
+<Multi_key> <s> <u> <p> <k> : "⊃k"  # latex \supset
+<Multi_key> <s> <u> <p> <l> : "⊃l"  # latex \supset
+<Multi_key> <s> <u> <p> <m> : "⊃m"  # latex \supset
+<Multi_key> <s> <u> <p> <n> : "⊃n"  # latex \supset
+<Multi_key> <s> <u> <p> <o> : "⊃o"  # latex \supset
+<Multi_key> <s> <u> <p> <p> : "⊃p"  # latex \supset
+<Multi_key> <s> <u> <p> <q> : "⊇"  # latex \supseteq
+<Multi_key> <s> <u> <p> <r> : "⊃r"  # latex \supset
+<Multi_key> <s> <u> <p> <s> : "⊃s"  # latex \supset
+<Multi_key> <s> <u> <p> <slash> : "⊃/"  # latex \supset
+<Multi_key> <s> <u> <p> <space> : "⊃ "  # latex \supset
+<Multi_key> <s> <u> <p> <t> : "⊃t"  # latex \supset
+<Multi_key> <s> <u> <p> <u> : "⊃u"  # latex \supset
+<Multi_key> <s> <u> <p> <underscore> : "⊃_"  # latex \supset
+<Multi_key> <s> <u> <p> <v> : "⊃v"  # latex \supset
+<Multi_key> <s> <u> <p> <w> : "⊃w"  # latex \supset
+<Multi_key> <s> <u> <p> <x> : "⊃x"  # latex \supset
+<Multi_key> <s> <u> <p> <y> : "⊃y"  # latex \supset
+<Multi_key> <s> <u> <p> <z> : "⊃z"  # latex \supset
+<Multi_key> <semicolon> : "⁏"  # latex ?
+<Multi_key> <t> <h> : "þ"  # thorn
+<Multi_key> <t> <h> <0> : "þ0"  # thorn
+<Multi_key> <t> <h> <1> : "þ1"  # thorn
+<Multi_key> <t> <h> <2> : "þ2"  # thorn
+<Multi_key> <t> <h> <3> : "þ3"  # thorn
+<Multi_key> <t> <h> <4> : "þ4"  # thorn
+<Multi_key> <t> <h> <5> : "þ5"  # thorn
+<Multi_key> <t> <h> <6> : "þ6"  # thorn
+<Multi_key> <t> <h> <7> : "þ7"  # thorn
+<Multi_key> <t> <h> <8> : "þ8"  # thorn
+<Multi_key> <t> <h> <9> : "þ9"  # thorn
+<Multi_key> <t> <h> <A> : "þA"  # thorn
+<Multi_key> <t> <h> <B> : "þB"  # thorn
+<Multi_key> <t> <h> <C> : "þC"  # thorn
+<Multi_key> <t> <h> <D> : "þD"  # thorn
+<Multi_key> <t> <h> <E> : "þE"  # thorn
+<Multi_key> <t> <h> <F> : "þF"  # thorn
+<Multi_key> <t> <h> <G> : "þG"  # thorn
+<Multi_key> <t> <h> <H> : "þH"  # thorn
+<Multi_key> <t> <h> <I> : "þI"  # thorn
+<Multi_key> <t> <h> <J> : "þJ"  # thorn
+<Multi_key> <t> <h> <K> : "þK"  # thorn
+<Multi_key> <t> <h> <L> : "þL"  # thorn
+<Multi_key> <t> <h> <M> : "þM"  # thorn
+<Multi_key> <t> <h> <N> : "þN"  # thorn
+<Multi_key> <t> <h> <O> : "þO"  # thorn
+<Multi_key> <t> <h> <P> : "þP"  # thorn
+<Multi_key> <t> <h> <Q> : "þQ"  # thorn
+<Multi_key> <t> <h> <R> : "þR"  # thorn
+<Multi_key> <t> <h> <S> : "þS"  # thorn
+<Multi_key> <t> <h> <T> : "þT"  # thorn
+<Multi_key> <t> <h> <U> : "þU"  # thorn
+<Multi_key> <t> <h> <V> : "þV"  # thorn
+<Multi_key> <t> <h> <W> : "þW"  # thorn
+<Multi_key> <t> <h> <X> : "þX"  # thorn
+<Multi_key> <t> <h> <Y> : "þY"  # thorn
+<Multi_key> <t> <h> <Z> : "þZ"  # thorn
+<Multi_key> <t> <h> <a> : "þa"  # thorn
+<Multi_key> <t> <h> <b> : "þb"  # thorn
+<Multi_key> <t> <h> <backslash> : "þ\"#"  # thorn
+<Multi_key> <t> <h> <c> : "þc"  # thorn
+<Multi_key> <t> <h> <d> : "þd"  # thorn
+<Multi_key> <t> <h> <e> : "þe"  # thorn
+<Multi_key> <t> <h> <e> <0> : "þe0"  # thorn
+<Multi_key> <t> <h> <e> <1> : "þe1"  # thorn
+<Multi_key> <t> <h> <e> <2> : "þe2"  # thorn
+<Multi_key> <t> <h> <e> <3> : "þe3"  # thorn
+<Multi_key> <t> <h> <e> <4> : "þe4"  # thorn
+<Multi_key> <t> <h> <e> <5> : "þe5"  # thorn
+<Multi_key> <t> <h> <e> <6> : "þe6"  # thorn
+<Multi_key> <t> <h> <e> <7> : "þe7"  # thorn
+<Multi_key> <t> <h> <e> <8> : "þe8"  # thorn
+<Multi_key> <t> <h> <e> <9> : "þe9"  # thorn
+<Multi_key> <t> <h> <e> <A> : "þeA"  # thorn
+<Multi_key> <t> <h> <e> <B> : "þeB"  # thorn
+<Multi_key> <t> <h> <e> <C> : "þeC"  # thorn
+<Multi_key> <t> <h> <e> <D> : "þeD"  # thorn
+<Multi_key> <t> <h> <e> <E> : "þeE"  # thorn
+<Multi_key> <t> <h> <e> <F> : "þeF"  # thorn
+<Multi_key> <t> <h> <e> <G> : "þeG"  # thorn
+<Multi_key> <t> <h> <e> <H> : "þeH"  # thorn
+<Multi_key> <t> <h> <e> <I> : "þeI"  # thorn
+<Multi_key> <t> <h> <e> <J> : "þeJ"  # thorn
+<Multi_key> <t> <h> <e> <K> : "þeK"  # thorn
+<Multi_key> <t> <h> <e> <L> : "þeL"  # thorn
+<Multi_key> <t> <h> <e> <M> : "þeM"  # thorn
+<Multi_key> <t> <h> <e> <N> : "þeN"  # thorn
+<Multi_key> <t> <h> <e> <O> : "þeO"  # thorn
+<Multi_key> <t> <h> <e> <P> : "þeP"  # thorn
+<Multi_key> <t> <h> <e> <Q> : "þeQ"  # thorn
+<Multi_key> <t> <h> <e> <R> : "þeR"  # thorn
+<Multi_key> <t> <h> <e> <S> : "þeS"  # thorn
+<Multi_key> <t> <h> <e> <T> : "þeT"  # thorn
+<Multi_key> <t> <h> <e> <U> : "þeU"  # thorn
+<Multi_key> <t> <h> <e> <V> : "þeV"  # thorn
+<Multi_key> <t> <h> <e> <W> : "þeW"  # thorn
+<Multi_key> <t> <h> <e> <X> : "þeX"  # thorn
+<Multi_key> <t> <h> <e> <Y> : "þeY"  # thorn
+<Multi_key> <t> <h> <e> <Z> : "þeZ"  # thorn
+<Multi_key> <t> <h> <e> <a> : "þea"  # thorn
+<Multi_key> <t> <h> <e> <b> : "þeb"  # thorn
+<Multi_key> <t> <h> <e> <backslash> : "þe\"#"  # thorn
+<Multi_key> <t> <h> <e> <c> : "þec"  # thorn
+<Multi_key> <t> <h> <e> <d> : "þed"  # thorn
+<Multi_key> <t> <h> <e> <e> : "þee"  # thorn
+<Multi_key> <t> <h> <e> <f> : "þef"  # thorn
+<Multi_key> <t> <h> <e> <g> : "þeg"  # thorn
+<Multi_key> <t> <h> <e> <h> : "þeh"  # thorn
+<Multi_key> <t> <h> <e> <i> : "þei"  # thorn
+<Multi_key> <t> <h> <e> <j> : "þej"  # thorn
+<Multi_key> <t> <h> <e> <k> : "þek"  # thorn
+<Multi_key> <t> <h> <e> <l> : "þel"  # thorn
+<Multi_key> <t> <h> <e> <m> : "þem"  # thorn
+<Multi_key> <t> <h> <e> <n> : "þen"  # thorn
+<Multi_key> <t> <h> <e> <o> : "þeo"  # thorn
+<Multi_key> <t> <h> <e> <p> : "þep"  # thorn
+<Multi_key> <t> <h> <e> <q> : "þeq"  # thorn
+<Multi_key> <t> <h> <e> <r> : "þer"  # thorn
+<Multi_key> <t> <h> <e> <r> <0> : "þer0"  # thorn
+<Multi_key> <t> <h> <e> <r> <1> : "þer1"  # thorn
+<Multi_key> <t> <h> <e> <r> <2> : "þer2"  # thorn
+<Multi_key> <t> <h> <e> <r> <3> : "þer3"  # thorn
+<Multi_key> <t> <h> <e> <r> <4> : "þer4"  # thorn
+<Multi_key> <t> <h> <e> <r> <5> : "þer5"  # thorn
+<Multi_key> <t> <h> <e> <r> <6> : "þer6"  # thorn
+<Multi_key> <t> <h> <e> <r> <7> : "þer7"  # thorn
+<Multi_key> <t> <h> <e> <r> <8> : "þer8"  # thorn
+<Multi_key> <t> <h> <e> <r> <9> : "þer9"  # thorn
+<Multi_key> <t> <h> <e> <r> <A> : "þerA"  # thorn
+<Multi_key> <t> <h> <e> <r> <B> : "þerB"  # thorn
+<Multi_key> <t> <h> <e> <r> <C> : "þerC"  # thorn
+<Multi_key> <t> <h> <e> <r> <D> : "þerD"  # thorn
+<Multi_key> <t> <h> <e> <r> <E> : "þerE"  # thorn
+<Multi_key> <t> <h> <e> <r> <F> : "þerF"  # thorn
+<Multi_key> <t> <h> <e> <r> <G> : "þerG"  # thorn
+<Multi_key> <t> <h> <e> <r> <H> : "þerH"  # thorn
+<Multi_key> <t> <h> <e> <r> <I> : "þerI"  # thorn
+<Multi_key> <t> <h> <e> <r> <J> : "þerJ"  # thorn
+<Multi_key> <t> <h> <e> <r> <K> : "þerK"  # thorn
+<Multi_key> <t> <h> <e> <r> <L> : "þerL"  # thorn
+<Multi_key> <t> <h> <e> <r> <M> : "þerM"  # thorn
+<Multi_key> <t> <h> <e> <r> <N> : "þerN"  # thorn
+<Multi_key> <t> <h> <e> <r> <O> : "þerO"  # thorn
+<Multi_key> <t> <h> <e> <r> <P> : "þerP"  # thorn
+<Multi_key> <t> <h> <e> <r> <Q> : "þerQ"  # thorn
+<Multi_key> <t> <h> <e> <r> <R> : "þerR"  # thorn
+<Multi_key> <t> <h> <e> <r> <S> : "þerS"  # thorn
+<Multi_key> <t> <h> <e> <r> <T> : "þerT"  # thorn
+<Multi_key> <t> <h> <e> <r> <U> : "þerU"  # thorn
+<Multi_key> <t> <h> <e> <r> <V> : "þerV"  # thorn
+<Multi_key> <t> <h> <e> <r> <W> : "þerW"  # thorn
+<Multi_key> <t> <h> <e> <r> <X> : "þerX"  # thorn
+<Multi_key> <t> <h> <e> <r> <Y> : "þerY"  # thorn
+<Multi_key> <t> <h> <e> <r> <Z> : "þerZ"  # thorn
+<Multi_key> <t> <h> <e> <r> <a> : "þera"  # thorn
+<Multi_key> <t> <h> <e> <r> <b> : "þerb"  # thorn
+<Multi_key> <t> <h> <e> <r> <backslash> : "þer\"#"  # thorn
+<Multi_key> <t> <h> <e> <r> <c> : "þerc"  # thorn
+<Multi_key> <t> <h> <e> <r> <d> : "þerd"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> : "þere"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <0> : "þere0"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <1> : "þere1"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <2> : "þere2"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <3> : "þere3"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <4> : "þere4"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <5> : "þere5"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <6> : "þere6"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <7> : "þere7"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <8> : "þere8"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <9> : "þere9"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <A> : "þereA"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <B> : "þereB"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <C> : "þereC"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <D> : "þereD"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <E> : "þereE"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <F> : "þereF"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <G> : "þereG"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <H> : "þereH"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <I> : "þereI"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <J> : "þereJ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <K> : "þereK"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <L> : "þereL"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <M> : "þereM"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <N> : "þereN"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <O> : "þereO"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <P> : "þereP"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <Q> : "þereQ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <R> : "þereR"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <S> : "þereS"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <T> : "þereT"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <U> : "þereU"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <V> : "þereV"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <W> : "þereW"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <X> : "þereX"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <Y> : "þereY"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <Z> : "þereZ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <a> : "þerea"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <b> : "þereb"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <backslash> : "þere\"#"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <c> : "þerec"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <d> : "þered"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <e> : "þeree"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> : "þeref"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <0> : "þeref0"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <1> : "þeref1"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <2> : "þeref2"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <3> : "þeref3"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <4> : "þeref4"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <5> : "þeref5"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <6> : "þeref6"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <7> : "þeref7"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <8> : "þeref8"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <9> : "þeref9"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <A> : "þerefA"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <B> : "þerefB"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <C> : "þerefC"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <D> : "þerefD"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <E> : "þerefE"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <F> : "þerefF"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <G> : "þerefG"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <H> : "þerefH"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <I> : "þerefI"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <J> : "þerefJ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <K> : "þerefK"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <L> : "þerefL"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <M> : "þerefM"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <N> : "þerefN"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <O> : "þerefO"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <P> : "þerefP"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <Q> : "þerefQ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <R> : "þerefR"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <S> : "þerefS"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <T> : "þerefT"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <U> : "þerefU"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <V> : "þerefV"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <W> : "þerefW"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <X> : "þerefX"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <Y> : "þerefY"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <Z> : "þerefZ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <a> : "þerefa"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <b> : "þerefb"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <backslash> : "þeref\"#"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <c> : "þerefc"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <d> : "þerefd"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <e> : "þerefe"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <f> : "þereff"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <g> : "þerefg"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <h> : "þerefh"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <i> : "þerefi"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <j> : "þerefj"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <k> : "þerefk"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <l> : "þerefl"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <m> : "þerefm"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <n> : "þerefn"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> : "þerefo"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <0> : "þerefo0"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <1> : "þerefo1"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <2> : "þerefo2"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <3> : "þerefo3"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <4> : "þerefo4"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <5> : "þerefo5"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <6> : "þerefo6"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <7> : "þerefo7"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <8> : "þerefo8"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <9> : "þerefo9"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <A> : "þerefoA"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <B> : "þerefoB"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <C> : "þerefoC"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <D> : "þerefoD"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <E> : "þerefoE"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <F> : "þerefoF"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <G> : "þerefoG"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <H> : "þerefoH"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <I> : "þerefoI"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <J> : "þerefoJ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <K> : "þerefoK"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <L> : "þerefoL"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <M> : "þerefoM"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <N> : "þerefoN"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <O> : "þerefoO"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <P> : "þerefoP"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <Q> : "þerefoQ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <R> : "þerefoR"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <S> : "þerefoS"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <T> : "þerefoT"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <U> : "þerefoU"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <V> : "þerefoV"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <W> : "þerefoW"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <X> : "þerefoX"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <Y> : "þerefoY"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <Z> : "þerefoZ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <a> : "þerefoa"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <b> : "þerefob"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <backslash> : "þerefo\"#"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <c> : "þerefoc"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <d> : "þerefod"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <e> : "þerefoe"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <f> : "þerefof"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <g> : "þerefog"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <h> : "þerefoh"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <i> : "þerefoi"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <j> : "þerefoj"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <k> : "þerefok"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <l> : "þerefol"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <m> : "þerefom"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <n> : "þerefon"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <o> : "þerefoo"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <p> : "þerefop"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <q> : "þerefoq"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> : "þerefor"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <0> : "þerefor0"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <1> : "þerefor1"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <2> : "þerefor2"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <3> : "þerefor3"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <4> : "þerefor4"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <5> : "þerefor5"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <6> : "þerefor6"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <7> : "þerefor7"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <8> : "þerefor8"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <9> : "þerefor9"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <A> : "þereforA"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <B> : "þereforB"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <C> : "þereforC"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <D> : "þereforD"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <E> : "þereforE"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <F> : "þereforF"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <G> : "þereforG"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <H> : "þereforH"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <I> : "þereforI"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <J> : "þereforJ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <K> : "þereforK"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <L> : "þereforL"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <M> : "þereforM"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <N> : "þereforN"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <O> : "þereforO"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <P> : "þereforP"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <Q> : "þereforQ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <R> : "þereforR"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <S> : "þereforS"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <T> : "þereforT"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <U> : "þereforU"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <V> : "þereforV"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <W> : "þereforW"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <X> : "þereforX"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <Y> : "þereforY"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <Z> : "þereforZ"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <a> : "þerefora"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <b> : "þereforb"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <backslash> : "þerefor\"#"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <c> : "þereforc"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <d> : "þereford"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <e> : "∴"  # latex \therefore
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <f> : "þereforf"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <g> : "þereforg"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <h> : "þereforh"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <i> : "þerefori"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <j> : "þereforj"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <k> : "þerefork"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <l> : "þereforl"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <m> : "þereform"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <n> : "þereforn"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <o> : "þereforo"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <p> : "þereforp"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <q> : "þereforq"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <r> : "þereforr"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <s> : "þerefors"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <slash> : "þerefor/"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <space> : "þerefor "  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <t> : "þerefort"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <u> : "þereforu"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <underscore> : "þerefor_"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <v> : "þereforv"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <w> : "þereforw"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <x> : "þereforx"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <y> : "þerefory"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <r> <z> : "þereforz"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <s> : "þerefos"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <slash> : "þerefo/"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <space> : "þerefo "  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <t> : "þerefot"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <u> : "þerefou"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <underscore> : "þerefo_"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <v> : "þerefov"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <w> : "þerefow"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <x> : "þerefox"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <y> : "þerefoy"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <o> <z> : "þerefoz"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <p> : "þerefp"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <q> : "þerefq"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <r> : "þerefr"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <s> : "þerefs"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <slash> : "þeref/"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <space> : "þeref "  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <t> : "þereft"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <u> : "þerefu"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <underscore> : "þeref_"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <v> : "þerefv"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <w> : "þerefw"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <x> : "þerefx"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <y> : "þerefy"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <f> <z> : "þerefz"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <g> : "þereg"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <h> : "þereh"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <i> : "þerei"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <j> : "þerej"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <k> : "þerek"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <l> : "þerel"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <m> : "þerem"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <n> : "þeren"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <o> : "þereo"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <p> : "þerep"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <q> : "þereq"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <r> : "þerer"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <s> : "þeres"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <slash> : "þere/"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <space> : "þere "  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <t> : "þeret"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <u> : "þereu"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <underscore> : "þere_"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <v> : "þerev"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <w> : "þerew"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <x> : "þerex"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <y> : "þerey"  # thorn
+<Multi_key> <t> <h> <e> <r> <e> <z> : "þerez"  # thorn
+<Multi_key> <t> <h> <e> <r> <f> : "þerf"  # thorn
+<Multi_key> <t> <h> <e> <r> <g> : "þerg"  # thorn
+<Multi_key> <t> <h> <e> <r> <h> : "þerh"  # thorn
+<Multi_key> <t> <h> <e> <r> <i> : "þeri"  # thorn
+<Multi_key> <t> <h> <e> <r> <j> : "þerj"  # thorn
+<Multi_key> <t> <h> <e> <r> <k> : "þerk"  # thorn
+<Multi_key> <t> <h> <e> <r> <l> : "þerl"  # thorn
+<Multi_key> <t> <h> <e> <r> <m> : "þerm"  # thorn
+<Multi_key> <t> <h> <e> <r> <n> : "þern"  # thorn
+<Multi_key> <t> <h> <e> <r> <o> : "þero"  # thorn
+<Multi_key> <t> <h> <e> <r> <p> : "þerp"  # thorn
+<Multi_key> <t> <h> <e> <r> <q> : "þerq"  # thorn
+<Multi_key> <t> <h> <e> <r> <r> : "þerr"  # thorn
+<Multi_key> <t> <h> <e> <r> <s> : "þers"  # thorn
+<Multi_key> <t> <h> <e> <r> <slash> : "þer/"  # thorn
+<Multi_key> <t> <h> <e> <r> <space> : "þer "  # thorn
+<Multi_key> <t> <h> <e> <r> <t> : "þert"  # thorn
+<Multi_key> <t> <h> <e> <r> <u> : "þeru"  # thorn
+<Multi_key> <t> <h> <e> <r> <underscore> : "þer_"  # thorn
+<Multi_key> <t> <h> <e> <r> <v> : "þerv"  # thorn
+<Multi_key> <t> <h> <e> <r> <w> : "þerw"  # thorn
+<Multi_key> <t> <h> <e> <r> <x> : "þerx"  # thorn
+<Multi_key> <t> <h> <e> <r> <y> : "þery"  # thorn
+<Multi_key> <t> <h> <e> <r> <z> : "þerz"  # thorn
+<Multi_key> <t> <h> <e> <s> : "þes"  # thorn
+<Multi_key> <t> <h> <e> <slash> : "þe/"  # thorn
+<Multi_key> <t> <h> <e> <space> : "þe "  # thorn
+<Multi_key> <t> <h> <e> <t> : "þet"  # thorn
+<Multi_key> <t> <h> <e> <u> : "þeu"  # thorn
+<Multi_key> <t> <h> <e> <underscore> : "þe_"  # thorn
+<Multi_key> <t> <h> <e> <v> : "þev"  # thorn
+<Multi_key> <t> <h> <e> <w> : "þew"  # thorn
+<Multi_key> <t> <h> <e> <x> : "þex"  # thorn
+<Multi_key> <t> <h> <e> <y> : "þey"  # thorn
+<Multi_key> <t> <h> <e> <z> : "þez"  # thorn
+<Multi_key> <t> <h> <f> : "þf"  # thorn
+<Multi_key> <t> <h> <g> : "þg"  # thorn
+<Multi_key> <t> <h> <h> : "þh"  # thorn
+<Multi_key> <t> <h> <i> : "þi"  # thorn
+<Multi_key> <t> <h> <j> : "þj"  # thorn
+<Multi_key> <t> <h> <k> : "þk"  # thorn
+<Multi_key> <t> <h> <l> : "þl"  # thorn
+<Multi_key> <t> <h> <m> : "þm"  # thorn
+<Multi_key> <t> <h> <n> : "þn"  # thorn
+<Multi_key> <t> <h> <o> : "þo"  # thorn
+<Multi_key> <t> <h> <p> : "þp"  # thorn
+<Multi_key> <t> <h> <q> : "þq"  # thorn
+<Multi_key> <t> <h> <r> : "þr"  # thorn
+<Multi_key> <t> <h> <s> : "þs"  # thorn
+<Multi_key> <t> <h> <slash> : "þ/"  # thorn
+<Multi_key> <t> <h> <space> : "þ "  # thorn
+<Multi_key> <t> <h> <t> : "þt"  # thorn
+<Multi_key> <t> <h> <u> : "þu"  # thorn
+<Multi_key> <t> <h> <underscore> : "þ_"  # thorn
+<Multi_key> <t> <h> <v> : "þv"  # thorn
+<Multi_key> <t> <h> <w> : "þw"  # thorn
+<Multi_key> <t> <h> <x> : "þx"  # thorn
+<Multi_key> <t> <h> <y> : "þy"  # thorn
+<Multi_key> <t> <h> <z> : "þz"  # thorn
+<Multi_key> <t> <i> <m> <e> <s> : "×"  # latex \times
+<Multi_key> <t> <o> : "→"  # latex \to
+<Multi_key> <t> <o> <0> : "→0"  # latex \to
+<Multi_key> <t> <o> <1> : "→1"  # latex \to
+<Multi_key> <t> <o> <2> : "→2"  # latex \to
+<Multi_key> <t> <o> <3> : "→3"  # latex \to
+<Multi_key> <t> <o> <4> : "→4"  # latex \to
+<Multi_key> <t> <o> <5> : "→5"  # latex \to
+<Multi_key> <t> <o> <6> : "→6"  # latex \to
+<Multi_key> <t> <o> <7> : "→7"  # latex \to
+<Multi_key> <t> <o> <8> : "→8"  # latex \to
+<Multi_key> <t> <o> <9> : "→9"  # latex \to
+<Multi_key> <t> <o> <A> : "→A"  # latex \to
+<Multi_key> <t> <o> <B> : "→B"  # latex \to
+<Multi_key> <t> <o> <C> : "→C"  # latex \to
+<Multi_key> <t> <o> <D> : "→D"  # latex \to
+<Multi_key> <t> <o> <E> : "→E"  # latex \to
+<Multi_key> <t> <o> <F> : "→F"  # latex \to
+<Multi_key> <t> <o> <G> : "→G"  # latex \to
+<Multi_key> <t> <o> <H> : "→H"  # latex \to
+<Multi_key> <t> <o> <I> : "→I"  # latex \to
+<Multi_key> <t> <o> <J> : "→J"  # latex \to
+<Multi_key> <t> <o> <K> : "→K"  # latex \to
+<Multi_key> <t> <o> <L> : "→L"  # latex \to
+<Multi_key> <t> <o> <M> : "→M"  # latex \to
+<Multi_key> <t> <o> <N> : "→N"  # latex \to
+<Multi_key> <t> <o> <O> : "→O"  # latex \to
+<Multi_key> <t> <o> <P> : "→P"  # latex \to
+<Multi_key> <t> <o> <Q> : "→Q"  # latex \to
+<Multi_key> <t> <o> <R> : "→R"  # latex \to
+<Multi_key> <t> <o> <S> : "→S"  # latex \to
+<Multi_key> <t> <o> <T> : "→T"  # latex \to
+<Multi_key> <t> <o> <U> : "→U"  # latex \to
+<Multi_key> <t> <o> <V> : "→V"  # latex \to
+<Multi_key> <t> <o> <W> : "→W"  # latex \to
+<Multi_key> <t> <o> <X> : "→X"  # latex \to
+<Multi_key> <t> <o> <Y> : "→Y"  # latex \to
+<Multi_key> <t> <o> <Z> : "→Z"  # latex \to
+<Multi_key> <t> <o> <a> : "→a"  # latex \to
+<Multi_key> <t> <o> <b> : "→b"  # latex \to
+<Multi_key> <t> <o> <backslash> : "→\"#"  # latex \to
+<Multi_key> <t> <o> <c> : "→c"  # latex \to
+<Multi_key> <t> <o> <d> : "→d"  # latex \to
+<Multi_key> <t> <o> <e> : "→e"  # latex \to
+<Multi_key> <t> <o> <f> : "→f"  # latex \to
+<Multi_key> <t> <o> <g> : "→g"  # latex \to
+<Multi_key> <t> <o> <h> : "→h"  # latex \to
+<Multi_key> <t> <o> <i> : "→i"  # latex \to
+<Multi_key> <t> <o> <j> : "→j"  # latex \to
+<Multi_key> <t> <o> <k> : "→k"  # latex \to
+<Multi_key> <t> <o> <l> : "→l"  # latex \to
+<Multi_key> <t> <o> <m> : "→m"  # latex \to
+<Multi_key> <t> <o> <n> : "→n"  # latex \to
+<Multi_key> <t> <o> <o> : "→o"  # latex \to
+<Multi_key> <t> <o> <p> : "⊤"  # latex \top
+<Multi_key> <t> <o> <q> : "→q"  # latex \to
+<Multi_key> <t> <o> <r> : "→r"  # latex \to
+<Multi_key> <t> <o> <s> : "→s"  # latex \to
+<Multi_key> <t> <o> <slash> : "→/"  # latex \to
+<Multi_key> <t> <o> <space> : "→ "  # latex \to
+<Multi_key> <t> <o> <t> : "→t"  # latex \to
+<Multi_key> <t> <o> <u> : "→u"  # latex \to
+<Multi_key> <t> <o> <underscore> : "→_"  # latex \to
+<Multi_key> <t> <o> <v> : "→v"  # latex \to
+<Multi_key> <t> <o> <w> : "→w"  # latex \to
+<Multi_key> <t> <o> <x> : "→x"  # latex \to
+<Multi_key> <t> <o> <y> : "→y"  # latex \to
+<Multi_key> <t> <o> <z> : "→z"  # latex \to
+<Multi_key> <u> <p> : "↑"  # latex \uparrow
+<Multi_key> <u> <p> <0> : "↑0"  # latex \uparrow
+<Multi_key> <u> <p> <1> : "↑1"  # latex \uparrow
+<Multi_key> <u> <p> <2> : "↑2"  # latex \uparrow
+<Multi_key> <u> <p> <3> : "↑3"  # latex \uparrow
+<Multi_key> <u> <p> <4> : "↑4"  # latex \uparrow
+<Multi_key> <u> <p> <5> : "↑5"  # latex \uparrow
+<Multi_key> <u> <p> <6> : "↑6"  # latex \uparrow
+<Multi_key> <u> <p> <7> : "↑7"  # latex \uparrow
+<Multi_key> <u> <p> <8> : "↑8"  # latex \uparrow
+<Multi_key> <u> <p> <9> : "↑9"  # latex \uparrow
+<Multi_key> <u> <p> <A> : "↑A"  # latex \uparrow
+<Multi_key> <u> <p> <B> : "↑B"  # latex \uparrow
+<Multi_key> <u> <p> <C> : "↑C"  # latex \uparrow
+<Multi_key> <u> <p> <D> : "↑D"  # latex \uparrow
+<Multi_key> <u> <p> <E> : "↑E"  # latex \uparrow
+<Multi_key> <u> <p> <F> : "↑F"  # latex \uparrow
+<Multi_key> <u> <p> <G> : "↑G"  # latex \uparrow
+<Multi_key> <u> <p> <H> : "↑H"  # latex \uparrow
+<Multi_key> <u> <p> <I> : "↑I"  # latex \uparrow
+<Multi_key> <u> <p> <J> : "↑J"  # latex \uparrow
+<Multi_key> <u> <p> <K> : "↑K"  # latex \uparrow
+<Multi_key> <u> <p> <L> : "↑L"  # latex \uparrow
+<Multi_key> <u> <p> <M> : "↑M"  # latex \uparrow
+<Multi_key> <u> <p> <N> : "↑N"  # latex \uparrow
+<Multi_key> <u> <p> <O> : "↑O"  # latex \uparrow
+<Multi_key> <u> <p> <P> : "↑P"  # latex \uparrow
+<Multi_key> <u> <p> <Q> : "↑Q"  # latex \uparrow
+<Multi_key> <u> <p> <R> : "↑R"  # latex \uparrow
+<Multi_key> <u> <p> <S> : "↑S"  # latex \uparrow
+<Multi_key> <u> <p> <T> : "↑T"  # latex \uparrow
+<Multi_key> <u> <p> <U> : "↑U"  # latex \uparrow
+<Multi_key> <u> <p> <V> : "↑V"  # latex \uparrow
+<Multi_key> <u> <p> <W> : "↑W"  # latex \uparrow
+<Multi_key> <u> <p> <X> : "↑X"  # latex \uparrow
+<Multi_key> <u> <p> <Y> : "↑Y"  # latex \uparrow
+<Multi_key> <u> <p> <Z> : "↑Z"  # latex \uparrow
+<Multi_key> <u> <p> <a> : "↑a"  # latex \uparrow
+<Multi_key> <u> <p> <b> : "↑b"  # latex \uparrow
+<Multi_key> <u> <p> <backslash> : "↑\"#"  # latex \uparrow
+<Multi_key> <u> <p> <c> : "↑c"  # latex \uparrow
+<Multi_key> <u> <p> <d> : "↑d"  # latex \uparrow
+<Multi_key> <u> <p> <e> : "↑e"  # latex \uparrow
+<Multi_key> <u> <p> <f> : "↑f"  # latex \uparrow
+<Multi_key> <u> <p> <g> : "↑g"  # latex \uparrow
+<Multi_key> <u> <p> <h> : "↑h"  # latex \uparrow
+<Multi_key> <u> <p> <i> : "↑i"  # latex \uparrow
+<Multi_key> <u> <p> <j> : "↑j"  # latex \uparrow
+<Multi_key> <u> <p> <k> : "↑k"  # latex \uparrow
+<Multi_key> <u> <p> <l> : "↑l"  # latex \uparrow
+<Multi_key> <u> <p> <l> <0> : "↑l0"  # latex \uparrow
+<Multi_key> <u> <p> <l> <1> : "↑l1"  # latex \uparrow
+<Multi_key> <u> <p> <l> <2> : "↑l2"  # latex \uparrow
+<Multi_key> <u> <p> <l> <3> : "↑l3"  # latex \uparrow
+<Multi_key> <u> <p> <l> <4> : "↑l4"  # latex \uparrow
+<Multi_key> <u> <p> <l> <5> : "↑l5"  # latex \uparrow
+<Multi_key> <u> <p> <l> <6> : "↑l6"  # latex \uparrow
+<Multi_key> <u> <p> <l> <7> : "↑l7"  # latex \uparrow
+<Multi_key> <u> <p> <l> <8> : "↑l8"  # latex \uparrow
+<Multi_key> <u> <p> <l> <9> : "↑l9"  # latex \uparrow
+<Multi_key> <u> <p> <l> <A> : "↑lA"  # latex \uparrow
+<Multi_key> <u> <p> <l> <B> : "↑lB"  # latex \uparrow
+<Multi_key> <u> <p> <l> <C> : "↑lC"  # latex \uparrow
+<Multi_key> <u> <p> <l> <D> : "↑lD"  # latex \uparrow
+<Multi_key> <u> <p> <l> <E> : "↑lE"  # latex \uparrow
+<Multi_key> <u> <p> <l> <F> : "↑lF"  # latex \uparrow
+<Multi_key> <u> <p> <l> <G> : "↑lG"  # latex \uparrow
+<Multi_key> <u> <p> <l> <H> : "↑lH"  # latex \uparrow
+<Multi_key> <u> <p> <l> <I> : "↑lI"  # latex \uparrow
+<Multi_key> <u> <p> <l> <J> : "↑lJ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <K> : "↑lK"  # latex \uparrow
+<Multi_key> <u> <p> <l> <L> : "↑lL"  # latex \uparrow
+<Multi_key> <u> <p> <l> <M> : "↑lM"  # latex \uparrow
+<Multi_key> <u> <p> <l> <N> : "↑lN"  # latex \uparrow
+<Multi_key> <u> <p> <l> <O> : "↑lO"  # latex \uparrow
+<Multi_key> <u> <p> <l> <P> : "↑lP"  # latex \uparrow
+<Multi_key> <u> <p> <l> <Q> : "↑lQ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <R> : "↑lR"  # latex \uparrow
+<Multi_key> <u> <p> <l> <S> : "↑lS"  # latex \uparrow
+<Multi_key> <u> <p> <l> <T> : "↑lT"  # latex \uparrow
+<Multi_key> <u> <p> <l> <U> : "↑lU"  # latex \uparrow
+<Multi_key> <u> <p> <l> <V> : "↑lV"  # latex \uparrow
+<Multi_key> <u> <p> <l> <W> : "↑lW"  # latex \uparrow
+<Multi_key> <u> <p> <l> <X> : "↑lX"  # latex \uparrow
+<Multi_key> <u> <p> <l> <Y> : "↑lY"  # latex \uparrow
+<Multi_key> <u> <p> <l> <Z> : "↑lZ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <a> : "↑la"  # latex \uparrow
+<Multi_key> <u> <p> <l> <b> : "↑lb"  # latex \uparrow
+<Multi_key> <u> <p> <l> <backslash> : "↑l\"#"  # latex \uparrow
+<Multi_key> <u> <p> <l> <c> : "↑lc"  # latex \uparrow
+<Multi_key> <u> <p> <l> <d> : "↑ld"  # latex \uparrow
+<Multi_key> <u> <p> <l> <e> : "↑le"  # latex \uparrow
+<Multi_key> <u> <p> <l> <f> : "↑lf"  # latex \uparrow
+<Multi_key> <u> <p> <l> <g> : "↑lg"  # latex \uparrow
+<Multi_key> <u> <p> <l> <h> : "↑lh"  # latex \uparrow
+<Multi_key> <u> <p> <l> <i> : "↑li"  # latex \uparrow
+<Multi_key> <u> <p> <l> <j> : "↑lj"  # latex \uparrow
+<Multi_key> <u> <p> <l> <k> : "↑lk"  # latex \uparrow
+<Multi_key> <u> <p> <l> <l> : "↑ll"  # latex \uparrow
+<Multi_key> <u> <p> <l> <m> : "↑lm"  # latex \uparrow
+<Multi_key> <u> <p> <l> <n> : "↑ln"  # latex \uparrow
+<Multi_key> <u> <p> <l> <o> : "↑lo"  # latex \uparrow
+<Multi_key> <u> <p> <l> <p> : "↑lp"  # latex \uparrow
+<Multi_key> <u> <p> <l> <q> : "↑lq"  # latex \uparrow
+<Multi_key> <u> <p> <l> <r> : "↑lr"  # latex \uparrow
+<Multi_key> <u> <p> <l> <s> : "↑ls"  # latex \uparrow
+<Multi_key> <u> <p> <l> <slash> : "↑l/"  # latex \uparrow
+<Multi_key> <u> <p> <l> <space> : "↑l "  # latex \uparrow
+<Multi_key> <u> <p> <l> <t> : "↑lt"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> : "↑lu"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <0> : "↑lu0"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <1> : "↑lu1"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <2> : "↑lu2"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <3> : "↑lu3"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <4> : "↑lu4"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <5> : "↑lu5"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <6> : "↑lu6"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <7> : "↑lu7"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <8> : "↑lu8"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <9> : "↑lu9"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <A> : "↑luA"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <B> : "↑luB"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <C> : "↑luC"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <D> : "↑luD"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <E> : "↑luE"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <F> : "↑luF"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <G> : "↑luG"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <H> : "↑luH"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <I> : "↑luI"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <J> : "↑luJ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <K> : "↑luK"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <L> : "↑luL"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <M> : "↑luM"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <N> : "↑luN"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <O> : "↑luO"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <P> : "↑luP"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <Q> : "↑luQ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <R> : "↑luR"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <S> : "↑luS"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <T> : "↑luT"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <U> : "↑luU"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <V> : "↑luV"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <W> : "↑luW"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <X> : "↑luX"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <Y> : "↑luY"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <Z> : "↑luZ"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <a> : "↑lua"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <b> : "↑lub"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <backslash> : "↑lu\"#"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <c> : "↑luc"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <d> : "↑lud"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <e> : "↑lue"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <f> : "↑luf"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <g> : "↑lug"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <h> : "↑luh"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <i> : "↑lui"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <j> : "↑luj"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <k> : "↑luk"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <l> : "↑lul"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <m> : "↑lum"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <n> : "↑lun"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <o> : "↑luo"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <p> : "↑lup"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <q> : "↑luq"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <r> : "↑lur"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <s> : "⊎"  # latex \uplus
+<Multi_key> <u> <p> <l> <u> <slash> : "↑lu/"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <space> : "↑lu "  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <t> : "↑lut"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <u> : "↑luu"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <underscore> : "↑lu_"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <v> : "↑luv"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <w> : "↑luw"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <x> : "↑lux"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <y> : "↑luy"  # latex \uparrow
+<Multi_key> <u> <p> <l> <u> <z> : "↑luz"  # latex \uparrow
+<Multi_key> <u> <p> <l> <underscore> : "↑l_"  # latex \uparrow
+<Multi_key> <u> <p> <l> <v> : "↑lv"  # latex \uparrow
+<Multi_key> <u> <p> <l> <w> : "↑lw"  # latex \uparrow
+<Multi_key> <u> <p> <l> <x> : "↑lx"  # latex \uparrow
+<Multi_key> <u> <p> <l> <y> : "↑ly"  # latex \uparrow
+<Multi_key> <u> <p> <l> <z> : "↑lz"  # latex \uparrow
+<Multi_key> <u> <p> <m> : "↑m"  # latex \uparrow
+<Multi_key> <u> <p> <n> : "↑n"  # latex \uparrow
+<Multi_key> <u> <p> <o> : "↑o"  # latex \uparrow
+<Multi_key> <u> <p> <p> : "↑p"  # latex \uparrow
+<Multi_key> <u> <p> <q> : "↑q"  # latex \uparrow
+<Multi_key> <u> <p> <r> : "↑r"  # latex \uparrow
+<Multi_key> <u> <p> <s> : "↑s"  # latex \uparrow
+<Multi_key> <u> <p> <slash> : "↑/"  # latex \uparrow
+<Multi_key> <u> <p> <space> : "↑ "  # latex \uparrow
+<Multi_key> <u> <p> <t> : "↑t"  # latex \uparrow
+<Multi_key> <u> <p> <u> : "↑u"  # latex \uparrow
+<Multi_key> <u> <p> <underscore> : "↑_"  # latex \uparrow
+<Multi_key> <u> <p> <v> : "↑v"  # latex \uparrow
+<Multi_key> <u> <p> <w> : "↑w"  # latex \uparrow
+<Multi_key> <u> <p> <x> : "↑x"  # latex \uparrow
+<Multi_key> <u> <p> <y> : "↑y"  # latex \uparrow
+<Multi_key> <u> <p> <z> : "↑z"  # latex \uparrow
+<Multi_key> <underscore> <0> : "₀"
+<Multi_key> <underscore> <1> : "₁"
+<Multi_key> <underscore> <2> : "₂"
+<Multi_key> <underscore> <3> : "₃"
+<Multi_key> <underscore> <4> : "₄"
+<Multi_key> <underscore> <5> : "₅"
+<Multi_key> <underscore> <6> : "₆"
+<Multi_key> <underscore> <7> : "₇"
+<Multi_key> <underscore> <8> : "₈"
+<Multi_key> <underscore> <9> : "₉"
+<Multi_key> <underscore> <D> : "Đ"
+<Multi_key> <underscore> <a> : "ₐ"
+<Multi_key> <underscore> <e> : "ₑ"
+<Multi_key> <underscore> <equal> : "₌"
+<Multi_key> <underscore> <h> : "ₕ"
+<Multi_key> <underscore> <i> : "ᵢ"
+<Multi_key> <underscore> <j> : "ⱼ"
+<Multi_key> <underscore> <k> : "ₖ"
+<Multi_key> <underscore> <l> : "ₗ"
+<Multi_key> <underscore> <m> : "ₘ"
+<Multi_key> <underscore> <minus> : "₋"
+<Multi_key> <underscore> <n> : "ₙ"
+<Multi_key> <underscore> <o> : "ₒ"
+<Multi_key> <underscore> <p> : "ₚ"
+<Multi_key> <underscore> <parenleft> : "₍"
+<Multi_key> <underscore> <parenright> : "₎"
+<Multi_key> <underscore> <plus> :  "₊"
+<Multi_key> <underscore> <r> : "ᵣ"
+<Multi_key> <underscore> <s> : "ₛ"
+<Multi_key> <underscore> <t> : "ₜ"
+<Multi_key> <underscore> <u> : "ᵤ"
+<Multi_key> <underscore> <v> : "ᵥ"
+<Multi_key> <underscore> <x> : "ₓ"
+<Multi_key> <v> <c> : "č"
+<Multi_key> <v> <e> <e> : "∨"  # latex \vee
+<Multi_key> <v> <e> <g> <a> <n> : "Ⓥ"
+<Multi_key> <v> <s> : "š"
+<Multi_key> <v> <z> : "ž"
+<Multi_key> <w> <e> <d> <g> <e> : "∧"  # latex \wedge
+<Multi_key> <x> <x> : "×"  # MULTIPLICATION SIGN
+<Multi_key> <y> <o> : "よ"  # yoneda

@@ -1,0 +1,35 @@
+(defcfg
+  input (device-file "/dev/input/by-id/usb-Logitech_G815_RGB_MECHANICAL_GAMING_KEYBOARD_079031593737-if01-event-kbd")
+  output (uinput-sink "KMonad: G815 media keys" "/usr/bin/sleep 1")
+  allow-cmd true
+)
+
+(defsrc
+  vold volu mute prev pp next
+)
+
+(deflayer default
+  vold volu @mute @prev @pp @next
+)
+
+(deflayer deadbeef
+  @dead-vold @dead-volu @dead-mute @dead-att XX @dead-0db
+)
+
+(defalias
+  cpp   (cmd-button "playerctl play-pause")
+  cprev (cmd-button "playerctl previous")
+  cnext (cmd-button "playerctl next")
+  cmute #(mute XX)
+  mute-or-dead (tap-next-press @cmute (layer-toggle deadbeef))
+  mute  (tap-hold 200 (cmd-button "/home/muf/.local/bin/switch-audio-device")      @cmute)
+  prev  (tap-hold 200 (cmd-button "/home/muf/.local/bin/media-shift-meta unshift") @cprev)
+  next  (tap-hold 200 (cmd-button "/home/muf/.local/bin/media-shift-meta shift"  ) @cnext)
+  ;;pp    (tap-hold 200 (cmd-button "/home/muf/.local/bin/media-show-current")       @cpp)
+  pp    (tap-next @cpp (layer-toggle deadbeef))
+  dead-att (cmd-button "deadbeef --volume -15dB")
+  dead-0db (cmd-button "deadbeef --volume   0dB")
+  dead-vold (cmd-button "deadbeef --volume -2")
+  dead-volu (cmd-button "deadbeef --volume +2")
+  dead-mute (cmd-button "deadbeef --volume 0")
+)
